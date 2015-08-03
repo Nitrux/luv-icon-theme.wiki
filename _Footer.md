@@ -1,0 +1,1 @@
+Icon theme is under development by [Nitrux S.A.](http://nitrux.in)
