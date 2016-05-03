@@ -26,7 +26,7 @@ So, the icons that are added to the theme are exactly those that are required. N
 
 # Using it in GTK Systems
 
-Gnome Shell, Cinnamon, Budgie and Pantheon use symbolic icons. Lüv ships with symbolic icons but they're not used by default. You can enable that by opening the `index.theme` file inside Lüv and Lüv Dark, scroll to the bottom and following the instructions there.
+Gnome Shell, Cinnamon, Budgie and Pantheon use symbolic icons. Lüv ships with symbolic icons but they're not used by default. You can enable that by opening the `index.theme` file inside Lüv and Lüv Dark, scrolling to the bottom of the file and following the instructions there.
 
 # Using it in Qt Systems
 
