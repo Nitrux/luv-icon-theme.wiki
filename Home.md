@@ -1,4 +1,4 @@
-Welcome to the Flattr (icons) wiki!
+Welcome to the #Lüv (icons) wiki!
 
 To install, clone the GitHub repository using git, or go to the main page of the repo and click on "Download zip" then extract the contents the correct folder.
 
