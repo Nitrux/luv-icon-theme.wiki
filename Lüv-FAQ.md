@@ -7,9 +7,9 @@ Lüv is an icon theme for freedesktop environments like Gnome, Plasma, XFCE, Mat
 # Creating New Issues
 
 Lüv works on every desktop that follows the freedesktop standards.
-* If an icon is blurry it's missing. Report it.
-* if an icon is the default application icon it's missing. Report it
-* If an icon is from the environment default icons like Adwaita, Breeze or Oxygen it's missing. Report it.
+* If an icon is blurry, it's missing. Report it.
+* if an icon is the default application icon, it's missing. Report it
+* If an icon is from the environment default icons like Adwaita, Breeze or Oxygen, it's missing. Report it.
 
 If you find any of those cases read the [README](https://github.com/NitruxSA/luv-icon-theme/blob/master/README.md) to properly report a missing icon.
 
