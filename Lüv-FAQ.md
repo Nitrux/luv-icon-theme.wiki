@@ -13,7 +13,7 @@ Lüv works on every desktop that follows the freedesktop standards.
 
 If you find any of those cases read the [README](https://github.com/NitruxSA/luv-icon-theme/blob/master/README.md) to properly report a missing icon.
 
-* if the icon is in theme and it's still not showing up please contact the developer of that software and kindly suggest to not use absolute paths in their launchers.
+* if the icon is in the theme and it's still not showing up please contact the developer of that software and kindly suggest to not use absolute paths in their launchers.
 
 # Completeness
 
