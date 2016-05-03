@@ -4,5 +4,5 @@
 * [Icon design guidelines in Lüv][design-guidelines]
 
 [home]: https://github.com/NitruxSA/luv-icon-theme/wiki
-[introduction]: https://github.com/NitruxSA/luv-icon-themes/wiki/Iconography-introduction-for-Lüv
-[design-guidelines]: https://github.com/NitruxSA/luv-icon-theme/Icon-design-guidelines-in-Lüv
+[introduction]: https://github.com/NitruxSA/luv-icon-theme/wiki/Icon-design-guidelines-in-L%C3%BCv
+[design-guidelines]: https://github.com/NitruxSA/luv-icon-theme/Icon-design-guidelines-in-L%C3%BCv
