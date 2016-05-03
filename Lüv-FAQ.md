@@ -34,7 +34,23 @@ No extra steps needed.
 
 # Contributions
 
+There are not style guides yet but there will be. It will be of the utmost importance that if you want to contribute you follow them though.
+
 # Licensing and Distribution
+
+This icon theme is licensed under the [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/). This license allows you to:
+
+* Share — copy and redistribute the material in any medium or format
+* Adapt — remix, transform, and build upon the material
+
+Under the following terms:
+
+* Attribution — You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.
+* ShareAlike — If you remix, transform, or build upon the material, **you must distribute your contributions under the same license as the original**.
+
+> Not version 3.0, not GPL, not LPGL, not BY-NC or any other license, it should be the same license.
+
+The full license text is included in the [LICENSE](https://github.com/NitruxSA/luv-icon-theme/blob/master/L%C3%BCv/LICENSE) file inside the theme's folders and should be included in distributed packages.
 
 # Notes
 
