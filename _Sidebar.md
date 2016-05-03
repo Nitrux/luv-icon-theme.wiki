@@ -1,10 +1,9 @@
 ## Index
 * [Home][home]
-* [Iconography introduction for Flattr][introduction]
-* [Icon design guidelines in Flattr][design-guidelines]
-* [Icon naming and categorization guidelines in Flattr][naming-categorization-guidelines]
+* [Iconography introduction for Lüv][introduction]
+* [Icon design guidelines in Lüv][design-guidelines]
+* [Icon naming and categorization guidelines in Lüv][naming-categorization-guidelines]
 
-[home]: https://github.com/NitruxSA/flattr-icons/wiki
-[introduction]: https://github.com/NitruxSA/flattr-icons/wiki/Iconography-introduction-for-Flattr
-[design-guidelines]: https://github.com/NitruxSA/flattr-icons/wiki/Icon-design-guidelines-in-Flattr
-[naming-categorization-guidelines]: https://github.com/NitruxSA/flattr-icons/wiki/Icon-naming-and-categorization-guidelines-in-Flattr
+[home]: https://github.com/NitruxSA/luv-icon-theme/wiki
+[introduction]: https://github.com/NitruxSA/luv-icon-themes/wiki/Iconography-introduction-for-Lüv
+[design-guidelines]: https://github.com/NitruxSA/luv-icon-theme/Icon-design-guidelines-in-Lüv
