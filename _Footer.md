@@ -1,1 +1,1 @@
-Icon theme is under development by [Nitrux S.A.](http://nitrux.in)
+Icon theme is under development by [Uri Herrera.](http://uriherrera.com)
