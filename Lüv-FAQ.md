@@ -2,7 +2,7 @@
 
 > `Baby don't hurt me, don't hurt me, no more.`
 
-Lüv is an icon theme for freedesktop environments like Gnome, Plasma, XFCE, Mate, etc..
+Lüv is an icon theme for freedesktop environments like Gnome, Plasma, XFCE, Mate, etc...
 
 # Creating New Issues
 
@@ -41,4 +41,5 @@ No extra steps needed.
 * Lüv is only available in SVG form and I have no plans to export it to raster images like PNGs.
 * Lüv is a production-ready icon theme there's no need for compiling or building at all.
 * Lüv is _**free and gratis artwork**_ but living costs are not. If you are able, please, consider sponsoring its development. You can do so by going here: http://uriherrera.com/sponsor/ and selecting an amount you're comfortable with.
+* If you're looking for Flattr it's available to download from [here](https://github.com/NitruxSA/luv-icon-theme/releases).
 
