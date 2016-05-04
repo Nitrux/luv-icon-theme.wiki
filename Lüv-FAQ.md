@@ -20,13 +20,17 @@ If you find any of those cases read the [README](https://github.com/NitruxSA/luv
 Lüv will eventually contain icons for all desktop environments; all recent versions of course. That basically means two things:
 
 * #1: Lüv will not have 15,678 icons. Many of those icons are no longer needed by the recent versions of said desktop environments.
-* #2: Lüv won't ship with 6 versions of the same icon e.g. system-help - why? because doing that makes developers not use icons properly, using an icon from the `/actions` folder as an application icon or vice versa because "it works" is bad practice. Icons should be selected depending on where they will be used in the interface and not at random.
+* #2: Lüv won't ship with 6 versions (sizes) of some icons, why? because doing that makes developers not use icons properly, using an icon from the `/actions` folder as an application icon or vice versa because "it works" is bad practice. Icons should be selected depending on where they will be used in the interface and not at random.
 
 So, the icons that are added to the theme are exactly those that are required. No more, no less.
 
-# Using it in GTK Systems
+# Using it in GTK 3 Systems
 
 Gnome Shell, Cinnamon, Budgie and Pantheon use symbolic icons. Lüv ships with symbolic icons but they're not used by default. You can enable that by opening the `index.theme` file inside Lüv and Lüv Dark, scrolling to the bottom of the file and following the instructions there.
+
+# Using it in GTK 2 Systems
+
+No extra steps needed.
 
 # Using it in Qt Systems
 
