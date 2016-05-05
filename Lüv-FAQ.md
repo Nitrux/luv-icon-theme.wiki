@@ -40,7 +40,7 @@ No extra steps needed.
 
 # Contributions
 
-There are not style guides yet but there will be. It will be of the utmost importance that if you want to contribute you follow them though.
+There are no style guides yet but there will be. It will be of the utmost importance that if you want to contribute you follow them though.
 
 # Licensing and Distribution
 
