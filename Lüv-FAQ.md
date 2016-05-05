@@ -54,7 +54,7 @@ Under the following terms:
 * Attribution — You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.
 * ShareAlike — If you remix, transform, or build upon the material, **you must distribute your contributions under the same license as the original**.
 
-> Not version 3.0, not GPL, not LPGL, not BY-NC or any other license, it should be the same license.
+> Not version 3.0, not GPL, not LPGL, not BY-NC or any other license, it should be the same license. if You fail to comply with this Public License, then Your rights under this Public License terminate automatically.
 
 The full license text is included in the [LICENSE](https://github.com/NitruxSA/luv-icon-theme/blob/master/L%C3%BCv/LICENSE) file inside the theme's folders and should be included in distributed packages.
 
