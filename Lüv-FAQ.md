@@ -2,7 +2,9 @@
 
 > `Baby don't hurt me, don't hurt me, no more.`
 
-Lüv is an icon theme for freedesktop environments like Gnome, Plasma, XFCE, Mate, etc. It features colors from Google’s Material Design color palette but **they're not** Material Design icons. The icons don't follow Material Design guidelines; they use their own.
+Lüv is an icon theme for freedesktop environments like Gnome, Plasma, XFCE, Mate, etc.
+
+It features colors from Google’s Material Design color palette but **they're not** Material Design icons. These icons don't follow the Material Design guidelines; they use their own.
 
 Its name is pronounced as _Love_.
 
