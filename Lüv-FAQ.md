@@ -58,6 +58,8 @@ Under the following terms:
 
 The full license text is included in the [LICENSE](https://github.com/NitruxSA/luv-icon-theme/blob/master/L%C3%BCv/LICENSE) file inside the theme's folders and should be included in distributed packages.
 
+The wallpapers included in the repository are also licensed under the [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/).
+
 # Notes
 
 * Lüv is only available in SVG form and I have no plans to export it to raster images like PNGs.
