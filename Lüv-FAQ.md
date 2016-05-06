@@ -6,8 +6,6 @@ Lüv is an icon theme for freedesktop environments like Gnome, Plasma, XFCE, Mat
 
 It's name is pronounced as _Love_.
 
-
-
 # Creating New Issues
 
 Lüv works on every desktop that follows the freedesktop standards.
