@@ -4,7 +4,7 @@
 
 Lüv is an icon theme for freedesktop environments like Gnome, Plasma, XFCE, Mate, etc.
 
-It features colors from Google’s Material Design color palette but **they're not** Material Design icons. These icons don't follow the Material Design guidelines; they use their own.
+It features colors from Google’s Material Design color palette but **they're not** Material Design icons. These icons don't follow the Material Design guidelines; they use their own. So _**please**_ do not refer to them as such.
 
 Its name is pronounced as _Love_.
 
