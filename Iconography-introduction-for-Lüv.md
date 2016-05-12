@@ -1,1 +1,5 @@
-## Background
+## Iconography
+
+Icons are visual artifacts to communicate, guide and inform users. In the context of software applications, an icon often represents a program, a function, data or a collection of data on a computer system. This icon theme is based on the concept of _usage by context_. **The _usage by context_ is determined by the need of an icon in a GUI** e.g. _toolbars use small, monochrome icons whereas application icons/logos displayed in taskbars, start menus and application launchers are bigger, colorful and use smooth gradients_.
+
+The very first issue this icon theme wants to address is the lack of coherence on some GUI applications in regard to their usage of icons. Applications (more often than we would like to admit) use icons the wrong way. This icon theme provides a differentiation factor to avoid such instances where an icon is used in the wrong place. By separating icons in two types of recognizable artifacts, application developers help users understand UI elements and navigate an interface.

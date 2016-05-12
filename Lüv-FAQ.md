@@ -8,9 +8,14 @@ It features colors from Google’s Material Design color palette but **they're n
 
 Its name is pronounced as _Love_.
 
+> The basic design principle is that of consistency and it’s based on Android’s community motto: _Be together not the same_. Icons use a baseline and this will allow the icons to have different dimensions but still be consistent with each other.
+
+> Not everything is a square, a circle, a rectangle or in a particular shape. For instance Inkscape. Inkscape would’ve been replaced for something more generic instead the icon is based off the original logo and retains many of the features of the logo however it is consistent with the rest of the icons. In other cases like VLC change comes by re-imagining the application’s interface and keeping a particular trait in their branding: the orange color.
+
 # Creating New Issues
 
 Lüv works on every desktop that follows the freedesktop standards.
+
 * If an icon is blurry, it's missing. Report it.
 * if an icon is the default application icon, it's missing. Report it
 * If an icon is from the environment default icons like Adwaita, Breeze or Oxygen, it's missing. Report it.
@@ -19,14 +24,15 @@ If you find any of those cases read the [README](https://github.com/NitruxSA/luv
 
 * if the icon is in the theme and it's still not showing up please contact the developer of that software and kindly suggest to not use absolute paths in their launchers. You may use [Hardcoded Icon Fixer](https://github.com/Foggalong/hardcode-fixer) to resolve this problem in the meantime.
 
+It's very important that issues contian all of the information pointed in the [README](https://github.com/NitruxSA/luv-icon-theme/blob/master/README.md), if your issue doesn't have all the information needed it won't be fixed.
+
 # Completeness
 
 Lüv will eventually contain icons for all desktop environments; all recent versions of course. That basically means two things:
 
-* #1: Lüv will not have 15,678 icons. Many of those icons are no longer needed by the recent versions of said desktop environments.
-* #2: Lüv won't ship with 6 versions (sizes) of some icons, why? because doing that makes developers not use icons properly, using an icon from the `/actions` folder as an application icon or vice versa because "it works" is bad practice. Icons should be selected depending on where they will be used in the interface and not at random.
-
-So, the icons that are added to the theme are exactly those that are required. No more, no less.
+* No.1: Lüv will not have a bazillion icons. Many of those icons are no longer needed by the recent versions of said desktop environments.
+* No.2: Lüv won't ship with 6 versions (sizes) of some icons, why? because doing that makes developers not use icons properly, using an icon from the `/actions` folder as an application icon or vice versa because "it works" is bad practice. Icons should be selected depending on where they will be used in the interface and not at random.
+* No.3: The icons that are added to the theme are exactly those that are required. No more no less.
 
 # Using it in GTK 3 Systems
 
@@ -42,7 +48,7 @@ No extra steps needed.
 
 # Contributions
 
-There are no style guides yet but there will be. It will be of the utmost importance that if you want to contribute you follow them though.
+There are no style guides yet but there will be. It will be of the utmost importance that if you want to contribute you follow them thoroughly.
 
 # Licensing and Distribution
 
@@ -56,16 +62,18 @@ Under the following terms:
 * Attribution — You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.
 * ShareAlike — If you remix, transform, or build upon the material, **you must distribute your contributions under the same license as the original**.
 
-> Not version 3.0, not GPL, not LPGL, not BY-NC or any other license, it should be the same license. If You fail to comply with this Public License, then Your rights under this Public License terminate automatically.
+> Not version 3.0, not GPL, not LPGL, not BY-NC or any other license. It should be the same license. If you fail to comply with this Public License, then your rights under this Public License terminate automatically.
 
 The full license text is included in the [LICENSE](https://github.com/NitruxSA/luv-icon-theme/blob/master/L%C3%BCv/LICENSE) file inside the theme's folders and should be included in distributed packages.
 
 The wallpapers included in the repository are also licensed under the [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/).
 
+Visit this [link](https://wiki.creativecommons.org/wiki/Best_practices_for_attribution) to know how to properly give Attribution.
+
 # Notes
 
 * Lüv is only available in SVG form and I have no plans to export it to raster images like PNGs.
-* Lüv is a production-ready icon theme there's no need for compiling or building at all.
+* Lüv is a production-ready icon theme and there's no need for compiling or building at all.
 * Lüv is _**free and gratis artwork**_ but living costs are not. If you are able, please, consider sponsoring its development. You can do so by going here: http://uriherrera.com/sponsor/ and selecting an amount you're comfortable with.
 * If you're looking for Flattr it's available to download from [here](https://github.com/NitruxSA/luv-icon-theme/releases).
 
