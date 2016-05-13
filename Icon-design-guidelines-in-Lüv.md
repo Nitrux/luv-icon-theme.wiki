@@ -1,5 +1,94 @@
 ## Iconography styles
 
-## Color Palettes
+### Overview
 
-## Sizes
+Lüv features two styles of icons:
+
+* Monochrome icons for actions, buttons, sidebars, panels and contextual menus; and
+* Colorful icons for folders, applications and mimetypes. 
+
+Monochrome icons are simple and user-friendly. These icons are highly simplified in nature for use at small sizes. Colorful icons are more literal, but they can also be metaphorical. These icons havre more complex designs that allow users to instantly recognize the concept that the graphic is representing.
+
+Be mindful of how icons are used in specific components in an interface, like the application toolbar, buttons, or dialogs where icons will inevitably vary in their size and design.
+
+Each icon is created using our design guidelines to depict in simple and minimal forms the universal concepts used commonly throughout a UI.
+
+====
+
+### Actions
+
+These icons are used to represent common actions like delete, print, and save. The design of `action` icons is simple, modern and friendly. Each icon is reduced to its minimal form, with every idea edited to its essence.
+
+#### Design principles
+
+Shapes are thin and geometric. Symmetry and consistency of shapes give the icons a unique quality, while keeping them simple and functional.
+
+Icons must fit within a squared area set by the _icon grid_. Icons should be pixel perfect, this means that all objects must be aligned to the _pixel grid_. You can enable the pixel grid by pressing `Shift+3` on Inkscape.
+
+#### Size
+
+`Action` icons are displayed at 16px, 22px and 24px. When creating icons it’s important to zoom-in for precision and also to make sure that _Snap to grid_ is set to *always* in the _Document Properties_.
+
+Inkscape provides a preview mode where you can visualize the icon in 16px, 24px, 32px, 48px and 128px. To visualize 22px icons change the document size to 24px, edit the icon and change it back to 22px.
+
+#### Icon grid
+
+The icon grid has been developed to facilitate consistency and establish a clear set of rules for the positioning of graphic elements. To visualize the icon grid for `action` icons press `Shift+bar`.
+
+#### Graphic area
+
+Overall the graphic elements should fit within a 16x16 area in 22x22 and 24x24 icons and a 12x12 area in 16x16 icons, however, in cases where the graphic is wider it can use up to 22px or 24px for 22x22 and 24px icons or 12px for 16x16px icons. Graphic elements need to keep the proper aspect ratio of what they're representing. Icons at all times have to have the same height of 16px for 22x22 and 24x24 icons and 12px for 16x16 icons.
+
+> When adding symbols to graphics such as "+", "-", etc. they should be placed at the bottom right corner of the bigger graphic and there must at least 2px of clearence between each element for 22x22 and 24x24 icons and 1px for 16x16 icons. The symbols should have a size of 6x6 for 22x22 and 24x24 icons and 5x5 for 16x16 icons.
+
+#### Geometry
+
+`Action` icons consist of squares, rectangles and in some cases circles. This small palette of universal and simple elements make it easier to systematize their placement on the icon grid.
+
+#### Strokes
+
+`Action` icons use 2px strokes for 22x22 and 24x24 icons with outlines and fill objects. Maintain a consistent stroke width in all instances, including curves, angles, and both interior and exterior strokes. `Action` icons at 16x16 use 1px strokes.
+
+====
+
+### Symbolic icons for GTK 3
+
+Symbolic icons are the same as 16x16 icons and therefore follow the same rules for their design. These icons however use a specific color: `#bebebe` which allows these icons to change color depending on the GTK theme used. If this color is not used then *icons will not change their color*.
+
+====
+
+### Applications
+
+Designing an icon for your application lets you showcase your app to users. In the desktop, an icon is the first introduction that users have to your app. The icon also appears on the application menu as a way for users to open your app.
+
+App icons are an essential vehicle for communicating your software. Simple, bold, and friendly, they communicate the core idea and intent of a software.
+
+#### Design approach
+
+`Application` icon design is created by incorporating flat design and skeumorphism. 
+
+These icons use a _baseline_ and this allows them to have different dimensions but still be consistent with each other as their persepectives start from the same point. Icons are symmetric and pixel pefect and use borders to distinguish each element from the one below or above it and from the background of the application itself.
+
+The icons are representative of real world and metaphorical conceptions of the software. Including elements that are linked to the software functionality like UI elements in the icons can make the icons recognizable to the users. There are instances however where it's best to simply adapt the original logo of the software to the style of the rest of the icons.
+
+#### Size
+
+`Application` icons are displayed at 256x256, 128x128, 64x64, 48x48, 32x32, 24x24, 22x22 and 16x16. When creating icons for all these different sizes *avoid downscaling the original graphic* that is not the correct way to create a new icon for each size, instead, make a new icon from the ground up and accomodate the features of the larger icon into the smaller icon. If you find that not all the detail of the larger icon fits remove those extra bits but make sure to retain the design of the larger icon.
+
+#### Graphic area
+
+
+
+====
+
+### Categories
+### Devices
+### Emblems
+### Emotes
+### Mime Types
+### Places
+### Status
+
+====
+
+### Color Palettes
