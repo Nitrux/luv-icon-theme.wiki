@@ -7,7 +7,7 @@ Lüv features two styles of icons:
 * Monochrome icons for actions, buttons, sidebars, panels and contextual menus; and
 * Colorful icons for folders, applications and mimetypes. 
 
-Monochrome icons are simple and user-friendly. These icons are highly simplified in nature for use at small sizes. Colorful icons are more literal, but they can also be metaphorical. These icons havre more complex designs that allow users to instantly recognize the concept that the graphic is representing.
+Monochrome icons are simple and user-friendly. These icons are highly simplified in nature for use at small sizes. Colorful icons are more literal, but they can also be metaphorical. These icons have more complex designs that allow users to instantly recognize the concept that the graphic is representing.
 
 Be mindful of how icons are used in specific components in an interface, like the application toolbar, buttons, or dialogs where icons will inevitably vary in their size and design.
 
@@ -71,13 +71,23 @@ These icons use a _baseline_ and this allows them to have different dimensions b
 
 The icons are representative of real world and metaphorical conceptions of the software. Including elements that are linked to the software functionality like UI elements in the icons can make the icons recognizable to the users. There are instances however where it's best to simply adapt the original logo of the software to the style of the rest of the icons.
 
+The _baseline_ is created from the bottom guide set by the graphic area; in 64x64 icons that is 5px from the bottom to where the graphic starts, in 48x48 icons that is 4px and in 32x32 icons it's 2px.
+
 #### Size
 
 `Application` icons are displayed at 256x256, 128x128, 64x64, 48x48, 32x32, 24x24, 22x22 and 16x16. When creating icons for all these different sizes *avoid downscaling the original graphic* that is not the correct way to create a new icon for each size, instead, make a new icon from the ground up and accomodate the features of the larger icon into the smaller icon. If you find that not all the detail of the larger icon fits remove those extra bits but make sure to retain the design of the larger icon.
 
 #### Graphic area
 
+The graphic area for `application` icons will vary from size to size and form icon to icon. Unlike `action` icons `application` icons don't have to fit inside the defined area but this area is to serve as boundaries to create the graphic.
 
+* 64x64: Create a new document, set the document size to 64x64, use the rectangle tool to draw a 54x54 sqaure and center it, convert the object to guides by pressing `Shift+G`.
+* 48x48: Create a new document, set the document size to 48x48, use the rectangle tool to draw a 40x40 sqaure and center it, convert the object to guides by pressing `Shift+G`.
+* 32x32: Create a new document, set the document size to 32x32, use the rectangle tool to draw a 28x28 sqaure and center it, convert the object to guides by pressing `Shift+G`.
+
+#### Borders
+
+`Application` icons use 1px borders to differentiate each element from the other and the application background. At all times the border must be 1px. The border is created by creating a larger or bigger element and then a smaller element above and not using the border that Inkscape adds to the elements. The border color is darker than the element above it, using the [HSL color model](https://en.wikipedia.org/wiki/HSL_and_HSV) the border is 10 steps darker than the element above.
 
 ====
 
@@ -92,3 +102,5 @@ The icons are representative of real world and metaphorical conceptions of the s
 ====
 
 ### Color Palettes
+
+Lüv uses the [Material Design Color Palette from Google](https://www.google.com/design/spec/style/color.html#color-color-palette). The icons are created using Inkscape but Inkscape doesn't come with the color palette however you can download it from [this repository](https://github.com/drac/Material-Design-Color-Palette-for-Inkscape). Once installed, select it from the available palettes.
