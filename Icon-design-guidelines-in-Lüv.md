@@ -99,7 +99,7 @@ The graphic area for `application` icons will vary from size to size and form ic
 
 `Application` icons use **drop shadows** to accentuate their shape from the background of the application or the application launcher. The most prominent shadow is the shadow of the *root element*. The shadow of this element is divide in 3 objects but the size, the radii of its corners and the starting point of the gradient is different from size to size.
 
-* 64x64:
+* 64x64: 
 * 48x48:
 * 32x32:
 
@@ -117,4 +117,4 @@ The graphic area for `application` icons will vary from size to size and form ic
 
 ### Color Palettes
 
-Lüv uses the [Material Design Color Palette from Google](https://www.google.com/design/spec/style/color.html#color-color-palette). The icons are created using Inkscape but Inkscape doesn't come with the color palette however you can download it from [this repository](https://github.com/drac/Material-Design-Color-Palette-for-Inkscape). Once installed, select it from the available palettes.
+Lüv uses the [Material Design Color Palette from Google](https://www.google.com/design/spec/style/color.html#color-color-palette). The icons are created using Inkscape but Inkscape doesn't come with the appropriate color palette but you can download it from [this repository](https://github.com/drac/Material-Design-Color-Palette-for-Inkscape). Once installed, select it from the available palettes.
