@@ -133,4 +133,4 @@ The graphic area for `application` icons will vary from size to size and form ic
 
 ### Color Palettes
 
-Lüv uses the [Material Design Color Palette from Google](https://www.google.com/design/spec/style/color.html#color-color-palette). The icons are created using Inkscape but Inkscape doesn't come with the appropriate color palette but you can download it from [this repository](https://github.com/drac/Material-Design-Color-Palette-for-Inkscape). Once installed, select it from the available palettes. 
+Lüv uses the [Material Design Color Palette from Google](https://www.google.com/design/spec/style/color.html#color-color-palette). The icons are created using Inkscape but Inkscape doesn't come with the appropriate color palette however you can download it from [this repository](https://github.com/drac/Material-Design-Color-Palette-for-Inkscape).
