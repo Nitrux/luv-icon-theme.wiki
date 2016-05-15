@@ -4,10 +4,6 @@
 
 Lüv is an icon theme for freedesktop environments like Gnome, Plasma, XFCE, Mate, etc.
 
-The basic design principle is that of consistency and it’s based on Android’s community motto: _Be together not the same_. Icons use a baseline and this will allow the icons to have different dimensions but still be consistent with each other.
-
-Not everything is a square, a circle, a rectangle or in a particular shape. For instance Inkscape. Inkscape would’ve been replaced for something more generic instead the icon is based off the original logo and retains many of the features of the logo however it is consistent with the rest of the icons. In other cases like VLC change comes by re-imagining the application’s interface and keeping a particular trait of their branding: the orange color.
-
 Its name is pronounced as _Love_.
 
 It features colors from Google’s Material Design color palette but **they're not** Material Design icons. These icons do not follow the Material Design guidelines; they have their own. So _**please**_ do not refer to them as such.
