@@ -1,4 +1,4 @@
-## Iconography
+## Introduction to Lüv
 
 Icons are visual artifacts to communicate, guide and inform users. In the context of software applications, an icon often represents a program, a function, data or a collection of data on a computer system. This icon theme is based on the concept of _usage by context_. **The _usage by context_ is determined by the need of an icon in a GUI**. By separating icons in two types of recognizable artifacts, application developers help users understand UI elements and navigate an interface.
 
