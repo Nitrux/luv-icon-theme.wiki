@@ -104,14 +104,20 @@ The graphic area for `application` icons will vary from size to size and form ic
 *For regular shapes*:
 
 * Squares/rectangles:
-   * 64x64: Draw a 3px radii square or rectangle of the same width and height of the *root element*; place your cursor at the bottom leftmost corner of the element and press `Shift+6` to use the *Bezier tool* and create a line that goes 3px from the left of the element to the right and 4px from the bottom to the top; place your cursor at the bottom rightmost corner of the element and press `Shift+6` to use the *Bezier tool* and create a line that goes 3px from the right of the element to the left and 4px from the bottom to the top; select each resulting element individually then press `G` and use the *Gradient* tool; drag the your cursor from the top the bottom to create a *linear gradient*  with the *first stop* (a square) at the top; select the *first stop* and color it `#000000` with 255 Alpha value; select the *last stop* and color it `#000000` with 0 Alpha value; select the leftmost element and apply a *radial gradient*; drag the *first stop* of the radial gradient to the same Y axis as the *linear gradient*; repeat for the rightmost element; move the elements 3px above the bottom edge of the canvas.
-   * 48x48:
-   * 32x32:
+
+  * Draw a 3px radii square or rectangle of the same width and height of the *root element*; place your cursor at the bottom leftmost corner of the element and press `Shift+6` to use the *Bezier tool* and create a line that goes 3px from the left of the element to the right and 4px from the bottom to the top; place your cursor at the bottom rightmost corner of the element and press `Shift+6` to use the *Bezier tool* and create a line that goes 3px from the right of the element to the left and 4px from the bottom to the top; select each resulting element individually then press `G` and use the *Gradient* tool; drag the your cursor from the top the bottom to create a *linear gradient*  with the *first stop* (a square) at the top; select the *first stop* and color it `#000000` with 255 Alpha value; select the *last stop* and color it `#000000` with 0 Alpha value; select the leftmost element and apply a *radial gradient*; drag the *first stop* of the radial gradient to the same Y axis as the *linear gradient*; repeat for the rightmost element; 
+
+    * *64x64*: Move the three elements 3px above the bottom edge of the canvas.
+    * *48x48*: Move the three elements 2px above the bottom edge of the canvas.
+    * *32x32*: Move the three elements to the bottom edge of the canvas.
 
 * Circles:
-   * 64x64:
-   * 48x48:
-   * 32x32:
+
+  * Draw a circle of the same width and height of the *root element*; press `G` to use the *Gradient* tool and apply a *radial gradient*; create a new stop at the end of the gradient so that there's 3 stops; color the first stop of the *radial gradient* `#000000` with 255 Alpha value; drag the *middle stop* 2px before the final stop and color it `#000000` with 127 Alpha value; select the *last stop* and color it `#000000` with 0 Alpha value;
+
+   * *64x64*: Move the element 3px above the bottom edge of the canvas.
+   * *48x48*: Move the element 2px above the bottom edge of the canvas.
+   * *32x32*: Move the element to the bottom edge of the canvas.
 
 *For irregular shapes*:
 
