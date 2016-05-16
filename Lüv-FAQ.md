@@ -12,9 +12,9 @@ It features colors from Google’s Material Design color palette but **they're n
 
 Lüv works on every desktop that follows the freedesktop standards.
 
-* If an icon is blurry, it's missing. Report it.
-* if an icon is the default application icon, it's missing. Report it
-* If an icon is from the environment default icons like Adwaita, Breeze or Oxygen, it's missing. Report it.
+* If an icon is blurry, it's missing. *Report it*.
+* if an icon is the default application icon, it's missing. *Report it*.
+* If an icon is from the environment default icons like Adwaita, Breeze or Oxygen, it's missing. *Report it*.
 
 If you find any of those cases read the [README](https://github.com/NitruxSA/luv-icon-theme/blob/master/README.md) to properly report a missing icon.
 
@@ -44,7 +44,7 @@ No extra steps needed.
 
 # Contributions
 
-There are no style guides yet but there will be. It will be of the utmost importance that if you want to contribute you follow them thoroughly.
+You can begin to contribute icons to the icon theme by following the [**Documentation**](https://github.com/NitruxSA/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv) in the wiki.
 
 # Licensing and Distribution
 
