@@ -73,7 +73,7 @@ These icons use a _baseline_ and this allows them to have different dimensions b
 
 The icons are representative of real world and metaphorical conceptions of the software. Including elements that are linked to the software functionality like UI elements in the icons can make the icons recognizable to the users. There are instances however where it's best to simply adapt the original logo of the software to the style of the rest of the icons.
 
-The _baseline_ is created from the bottom guide set by the graphic area; in 64x64 icons that is 5px from the bottom to where the graphic starts; in 48x48 icons that is 4px and in 32x32 icons that is 2px.
+The _baseline_ is created from the bottom guide set by the graphic area; in 64x64 icons that is 5px from the bottom of the canvas to the top; in 48x48 icons that is 4px and in 32x32 icons that is 2px.
 
 #### Size
 
@@ -89,9 +89,17 @@ The graphic area for `application` icons will vary from size to size and form ic
 
 #### Geometry
 
-`Application` icons use corners that have a radii of 3px, 2px, 1px and 0px. Applying the correct radii is dependent on the size of the icon and how many elements are already layered in the canvas. For instance: In a 64x64 icon the *root element* will have a corner with a radii of 3px and the element above it will have a radii of 2px. For 48x48 and 32x32 icons the *root element* has a radii of 2px and the element above will have a radii of 1px.
+`Application` icons use squares and rectangles that have a radii of 3px, 2px, 1px and 0px or circles. Applying the correct radii is dependent on the size of the icon and how many elements are already layered in the canvas. For instance: In a 64x64 icon the *root element* will have corners with a radii of 3px and the element above it will have a radii of 2px. For 48x48 and 32x32 icons the *root element* has a radii of 2px and the element above will have a radii of 1px.
 
 > The visual discrepancy that results in having both elements with the same radii is notable and causes the icon to lose consistency with the styling.
+
+Height and width in rectangular icons can vary but the height doesn't have to exceed the *graphic area*. That means that for example: icons can't exceed 54px height but can have between 54 and 64px in width in 64x64 icons. 
+
+The diameter of circular icons is **fixed**:
+
+* 64x64: 52x52
+* 48x48: 38x38
+* 32x32: 26x26
 
 #### Borders
 
@@ -113,17 +121,21 @@ The graphic area for `application` icons will vary from size to size and form ic
 
 * Circles:
 
-  * Draw a circle of the same width and height of the *root element*; press `G` to use the *Gradient* tool and apply a *radial gradient*; create a new stop at the end of the gradient so that there's 3 stops; color the first stop of the *radial gradient* `#000000` with 255 Alpha value; drag the *middle stop* 2px before the final stop and color it `#000000` with 127 Alpha value; select the *last stop* and color it `#000000` with 0 Alpha value;
+  * Draw a circle of the same diameter of the *root element*; press `G` to use the *Gradient* tool and apply a *radial gradient*; create a new stop at the end of the gradient so that there's 3 stops; color the first stop of the *radial gradient* `#000000` with 255 Alpha value; drag the *middle stop* 2px before the final stop and color it `#000000` with 127 Alpha value; select the *last stop* and color it `#000000` with 0 Alpha value;
 
-   * *64x64*: Move the element 3px above the bottom edge of the canvas.
-   * *48x48*: Move the element 2px above the bottom edge of the canvas.
-   * *32x32*: Move the element to the bottom edge of the canvas.
+    * *64x64*: Move the element 3px above the bottom edge of the canvas.
+    * *48x48*: Move the element 2px above the bottom edge of the canvas.
+    * *32x32*: Move the element to the bottom edge of the canvas.
 
 *For irregular shapes*:
 
-* 64x64:
-* 48x48:
-* 32x32:
+  * After completing the design press `Ctrl++` to create a union of the paths that conform the icon; divide the resulting element(s) accordingly to create the shadow; use linear or radial gradients as appropriate with the necessary stops to create the same effect of drop shadow as the other icons.
+
+    * *64x64*: Move the element 3px above the bottom edge of the canvas.
+    * *48x48*: Move the element 2px above the bottom edge of the canvas.
+    * *32x32*: Move the element to the bottom edge of the canvas.
+
+It's important that even though the design of the icon features an irregular shape the shadow must be consistent.
 
 ====
 
