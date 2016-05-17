@@ -14,7 +14,7 @@ The latest release is version 0.4 - that is the latest *release* but the reposit
 
 Releases are tagged when there's enough portions of the theme done. It's recommended that **you clone the repository** rather than downloading the tagged released file if you want to enjoy the icon theme fully.
 
-# Installs and Updates
+# Installing and Updates
 
 See [README](https://github.com/NitruxSA/luv-icon-theme/blob/master/README.md) for install instructions. Binary packages *are not available*. To update simply issue the command `git pull` where you've cloned the repository.
 
