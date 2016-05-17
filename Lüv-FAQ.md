@@ -14,6 +14,12 @@ The latest release is version 0.4 - that is the latest *release* but the reposit
 
 Releases are tagged when there's enough portions of the theme done. It's recommended that **you clone the repository** rather than downloading the tagged released file if you want to enjoy the icon theme fully.
 
+# Installs and Updates
+
+See [README](https://github.com/NitruxSA/luv-icon-theme/blob/master/README.md) for install instructions. Binary packages *are not available*. To update simply issue the command `git pull` where you've cloned the repository.
+
+*Tip: Clone the repository and create links in `/usr/share/icons` or `~/.icons` or `~/.local/share/icons` pointing to the folders from  your local clone and use the command `git pull` to update the theme.*
+
 # Creating New Issues
 
 Lüv works on every desktop that follows the freedesktop standards.
@@ -82,4 +88,3 @@ The license as explained above allows you to do *whatever you want* as long as y
 * Lüv is a production-ready icon theme and there's no need for compiling or building at all.
 * Lüv is _**free and gratis artwork**_ but living costs are not. If you are able, please, consider sponsoring its development. You can do so by going here: http://uriherrera.com/sponsor/ and selecting an amount you're comfortable with.
 * If you're looking for Flattr it's available to download from [here](https://github.com/NitruxSA/luv-icon-theme/releases).
-
