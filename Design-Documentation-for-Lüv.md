@@ -190,9 +190,10 @@ See [Applications](https://github.com/NitruxSA/luv-icon-theme/wiki/Design-Docume
 
   * After completing the design press `Ctrl++` to create a union of the paths that conform the icon; divide the resulting element(s) accordingly to create the shadow; use linear or radial gradients as appropriate with the necessary stops to create the same effect of drop shadow as the other icons.
 
-    * *64x64*: Move the element 3px above the bottom edge of the canvas.
-    * *48x48*: Move the element 2px above the bottom edge of the canvas.
-    * *32x32*: Move the element to the bottom edge of the canvas.
+    * *32x32*: Move the three elements to the bottom edge of the canvas.
+    * *24x24*: Move the three elements to the bottom edge of the canvas.
+    * *22x22*: Move the three elements to the bottom edge of the canvas.
+    * *16x16*: Move the three elements to the bottom edge of the canvas.
 
 It's important that even though the design of the icon features an irregular shape the shadow must be consistent.
 
