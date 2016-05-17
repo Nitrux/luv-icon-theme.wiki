@@ -88,4 +88,3 @@ The license as explained above allows you to do *whatever you want* as long as y
 * Lüv is a production-ready icon theme and there's no need for compiling or building at all.
 * Lüv is _**free and gratis artwork**_ but living costs are not. If you are able, please, consider sponsoring its development. You can do so by going here: http://uriherrera.com/sponsor/ and selecting an amount you're comfortable with.
 * If you're looking for Flattr it's available to download from [here](https://github.com/NitruxSA/luv-icon-theme/releases).
-
