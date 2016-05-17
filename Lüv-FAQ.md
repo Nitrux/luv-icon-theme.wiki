@@ -8,6 +8,12 @@ Its name is pronounced as _Love_.
 
 It features colors from Google’s Material Design color palette but **they're not** Material Design icons. These icons do not follow the Material Design guidelines; they have their own. So _**please**_ do not refer to them as such.
 
+# Releases
+
+The latest release is version 0.4 - that is the latest *release* but the repository is updated everyday with the occassional time off on weekends.
+
+Releases are tagged when there's enough portions of the theme done. It's recommended that **you clone the repository** rather than downloading the tagged released file if you want to enjoy the icon theme fully.
+
 # Creating New Issues
 
 Lüv works on every desktop that follows the freedesktop standards.
@@ -65,6 +71,10 @@ The full license text is included in the [LICENSE](https://github.com/NitruxSA/l
 The wallpapers included in the repository are also licensed under the [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/).
 
 Visit this [link](https://wiki.creativecommons.org/wiki/Best_practices_for_attribution) to know how to properly give Attribution.
+
+# Derivatives
+
+The license as explained above allows you to do *whatever you want* as long as you comply with its terms but we _**strongly and fully recommend**_ that you follow the provided [**Documentation**](https://github.com/NitruxSA/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv) to create derivative work since we would like that derivative works tried to maintain the same standard of quality that we've set for the theme ourselves.
 
 # Notes
 
