@@ -162,7 +162,14 @@ The graphic area for `application` icons will vary from size to size and form ic
 
 #### Geometry
 
-See [Applications](https://github.com/NitruxSA/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv#geometry-1). For 32x32 icons the *root element* has a radii of 2px and the element above will have a radii of 1px. For 24x24, 22x22 and 16x16 icons  the *root element* has a radii of 1px and the element above will have a radii of 0px.
+See [Applications](https://github.com/NitruxSA/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv#geometry-1). For 32x32 icons the *root element* has a radii of 2px and the element above will have a radii of 1px. For 24x24, 22x22 and 16x16 icons the *root element* has a radii of 1px and the element above will have a radii of 0px.
+
+The diameter of circular icons is **fixed**:
+
+* 32x32: 26x26
+* 24x24: 18x18
+* 22x22: 16x16
+* 16x16: 14x14
 
 #### Borders
 
@@ -183,6 +190,15 @@ See [Applications](https://github.com/NitruxSA/luv-icon-theme/wiki/Design-Docume
   * Draw a 1px radii square or rectangle of the same width and height of the *root element*; place your cursor at the bottom leftmost corner of the element and press `Shift+6` to use the *Bezier tool* and create a line that goes 3px from the left of the element to the right and 3px from the bottom to the top; place your cursor at the bottom rightmost corner of the element and press `Shift+6` to use the *Bezier tool* and create a line that goes 3px from the right of the element to the left and 3px from the bottom to the top; select each resulting element individually then press `G` and use the *Gradient* tool; drag the your cursor from the top the bottom to create a *linear gradient*  with the *first stop* (a square) at the top; select the *first stop* and color it `#000000` with 255 Alpha value; select the *last stop* and color it `#000000` with 0 Alpha value; select the leftmost element and apply a *radial gradient*; drag the *first stop* of the radial gradient to the same Y axis as the *linear gradient*; repeat for the rightmost element;
 
     * *24x24*: Move the three elements to the bottom edge of the canvas.
+    * *22x22*: Move the three elements to the bottom edge of the canvas.
+    * *16x16*: Move the three elements to the bottom edge of the canvas.
+
+* Circles:
+
+   * See [Applications](https://github.com/NitruxSA/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv#shadows).
+
+    * *32x32*: Move the three elements to the bottom edge of the canvas.
+   * *24x24*: Move the three elements to the bottom edge of the canvas.
     * *22x22*: Move the three elements to the bottom edge of the canvas.
     * *16x16*: Move the three elements to the bottom edge of the canvas.
 
