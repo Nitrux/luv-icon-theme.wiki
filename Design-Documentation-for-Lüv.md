@@ -195,10 +195,10 @@ See [Applications](https://github.com/NitruxSA/luv-icon-theme/wiki/Design-Docume
 
 * Circles:
 
-   * See [Applications](https://github.com/NitruxSA/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv#shadows).
+  * See [Applications](https://github.com/NitruxSA/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv#shadows).
 
     * *32x32*: Move the three elements to the bottom edge of the canvas.
-   * *24x24*: Move the three elements to the bottom edge of the canvas.
+    * *24x24*: Move the three elements to the bottom edge of the canvas.
     * *22x22*: Move the three elements to the bottom edge of the canvas.
     * *16x16*: Move the three elements to the bottom edge of the canvas.
 
