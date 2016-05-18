@@ -58,7 +58,7 @@ No extra steps needed.
 
 You can begin to contribute icons to the icon theme by following the [**Documentation**](https://github.com/NitruxSA/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv) in the wiki.
 
-If you have and icon to contribute to the theme create a pull request. *This is the only way we can review your work*. If you have doubts about the [**Documentation**](https://github.com/NitruxSA/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv) create an issue.
+If you have an icon to contribute to the theme create a pull request. *This is the only way we can review your work*. If you have doubts about the [**Documentation**](https://github.com/NitruxSA/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv) create an issue.
 
 # Licensing and Distribution
 
