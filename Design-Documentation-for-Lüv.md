@@ -1,6 +1,4 @@
-## Iconography styles
-
-### Overview
+## Overview
 
 Lüv features two styles of icons:
 
