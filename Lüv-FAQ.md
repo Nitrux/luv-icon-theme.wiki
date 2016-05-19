@@ -32,7 +32,7 @@ If you find any of those cases read the [README](https://github.com/NitruxSA/luv
 
 * if the icon is in the theme and it's still not showing up please contact the developer of that software and kindly suggest to not use absolute paths in their launchers. You may use [Hardcoded Icon Fixer](https://github.com/Foggalong/hardcode-fixer) to resolve this problem in the meantime.
 
-It's very important that issues have all of the information listed in the [README](https://github.com/NitruxSA/luv-icon-theme/blob/master/README.md). *If your issue doesn't have all the information required **it won't be fixed***.
+It's very important that issues have all of the information listed in the [README](https://github.com/NitruxSA/luv-icon-theme/blob/master/README.md). *If your issue doesn't have all the information required* **it won't be fixed**.
 
 # Completeness
 
