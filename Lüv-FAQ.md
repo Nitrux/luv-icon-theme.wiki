@@ -36,7 +36,7 @@ It's very important that issues have all of the information listed in the [READM
 
 # Completeness
 
-Lüv will eventually contain icons for all desktop environments; all recent versions that is. That basically means two things:
+Lüv will eventually contain icons for all desktop environments; all recent versions that is. That basically means three things:
 
 * No.1: Lüv will not have a bazillion icons. Many of those icons are no longer needed by the recent versions of said desktop environments.
 * No.2: Lüv won't ship with 6 versions (sizes) of some icons, why? because doing that makes developers not use icons properly, using an icon from the `/actions` folder as an application icon or vice versa because "it works" is bad practice. Icons should be selected depending on where they will be used in the interface and not at random.
