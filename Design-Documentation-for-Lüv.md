@@ -223,69 +223,19 @@ See [Applications](https://github.com/NitruxSA/luv-icon-theme/wiki/Design-Docume
 
 #### Size
 
-The icons are displayed at 32x32, 24x24, 22x22 and 16x16. When creating icons for all these different sizes *avoid down scaling the original graphic* that is not the correct way to create a new icon for each size, instead, make a new icon from the ground up and accommodate the features of the larger icon into the smaller icon. If you find that not all the detail of the larger icon fits remove those extra bits but make sure to retain the design of the larger icon.
+
 
 #### Graphic area
 
-The graphic area for `application` icons will vary from size to size and form icon to icon. Unlike `action` icons `application` icons don't have to fit inside the defined area but this area is to serve as boundaries to create the graphic.
-
-* 32x32: Create a new document; set the document size to 32x32, use the rectangle tool to draw a 28x28 square and center it; convert the object to guides by pressing `Shift+G`.
-* 24x24: Create a new document; set the document size to 24x24, use the rectangle tool to draw a 20x20 square and center it; convert the object to guides by pressing `Shift+G`.
-* 22x22: Create a new document; set the document size to 22x22, use the rectangle tool to draw a 18x18 square and center it; convert the object to guides by pressing `Shift+G`.
-* 16x16: Create a new document; set the document size to 16x16, use the rectangle tool to draw a 14x14 square and center it; convert the object to guides by pressing `Shift+G`.
 
 #### Geometry
 
-See [Applications](https://github.com/NitruxSA/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv#geometry-1). For 32x32 icons the *root element* has a radii of 2px and the element above will have a radii of 1px. For 24x24, 22x22 and 16x16 icons the *root element* has a radii of 1px and the element above will have a radii of 0px.
-
-The diameter of circular icons is **fixed**:
-
-* 32x32: 26x26
-* 24x24: 18x18
-* 22x22: 16x16
-* 16x16: 14x14
 
 #### Borders
 
 See [Applications](https://github.com/NitruxSA/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv#borders).
 
 #### Shadows
-
-See [Applications](https://github.com/NitruxSA/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv#shadows).
-
-*For regular shapes*:
-
-* Squares/rectangles:
-
-  * Draw a 3px radii square or rectangle of the same width and height of the *root element*; place your cursor at the bottom leftmost corner of the element and press `Shift+6` to use the *Bezier tool* and create a line that goes 3px from the left of the element to the right and 4px from the bottom to the top; place your cursor at the bottom rightmost corner of the element and press `Shift+6` to use the *Bezier tool* and create a line that goes 3px from the right of the element to the left and 4px from the bottom to the top; select each resulting element individually then press `G` and use the *Gradient* tool; drag the your cursor from the top the bottom to create a *linear gradient*  with the *first stop* (a square) at the top; select the *first stop* and color it `#000000` with 255 Alpha value; select the *last stop* and color it `#000000` with 0 Alpha value; select the leftmost element and apply a *radial gradient*; drag the *first stop* of the radial gradient to the same Y axis as the *linear gradient*; repeat for the rightmost element;
-
-    * *32x32*: Move the three elements to the bottom edge of the canvas.
-
-  * Draw a 1px radii square or rectangle of the same width and height of the *root element*; place your cursor at the bottom leftmost corner of the element and press `Shift+6` to use the *Bezier tool* and create a line that goes 3px from the left of the element to the right and 3px from the bottom to the top; place your cursor at the bottom rightmost corner of the element and press `Shift+6` to use the *Bezier tool* and create a line that goes 3px from the right of the element to the left and 3px from the bottom to the top; select each resulting element individually then press `G` and use the *Gradient* tool; drag the your cursor from the top the bottom to create a *linear gradient*  with the *first stop* (a square) at the top; select the *first stop* and color it `#000000` with 255 Alpha value; select the *last stop* and color it `#000000` with 0 Alpha value; select the leftmost element and apply a *radial gradient*; drag the *first stop* of the radial gradient to the same Y axis as the *linear gradient*; repeat for the rightmost element;
-
-    * *24x24*: Move the three elements to the bottom edge of the canvas.
-    * *22x22*: Move the three elements to the bottom edge of the canvas.
-    * *16x16*: Move the three elements to the bottom edge of the canvas.
-
-* Circles:
-
-  * See [Applications](https://github.com/NitruxSA/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv#shadows).
-
-    * *32x32*: Move the three elements to the bottom edge of the canvas.
-    * *24x24*: Move the three elements to the bottom edge of the canvas.
-    * *22x22*: Move the three elements to the bottom edge of the canvas.
-    * *16x16*: Move the three elements to the bottom edge of the canvas.
-
-*For irregular shapes*:
-
-  * After completing the design press `Ctrl++` to create a union of the paths that conform the icon; divide the resulting element(s) accordingly to create the shadow; use linear or radial gradients as appropriate with the necessary stops to create the same effect of drop shadow as the other icons.
-
-    * *32x32*: Move the three elements to the bottom edge of the canvas.
-    * *24x24*: Move the three elements to the bottom edge of the canvas.
-    * *22x22*: Move the three elements to the bottom edge of the canvas.
-    * *16x16*: Move the three elements to the bottom edge of the canvas.
-
-It's important that even though the design of the icon features an irregular shape the shadow must be consistent.
 
 ====
 
