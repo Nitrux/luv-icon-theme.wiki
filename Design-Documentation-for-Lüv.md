@@ -3,7 +3,7 @@
 Lüv features two styles of icons:
 
 * Monochrome icons for actions, buttons, sidebars, panels and contextual menus; and
-* Colorful icons for folders, applications and mime types. 
+* Colorful icons for folders, applications, categories and mime types. 
 
 Monochrome icons are simple and user-friendly. These icons are highly simplified in nature for use at small sizes. Colorful icons are more literal, but they can also be metaphorical. These icons have more complex designs that allow users to instantly recognize the concept that the graphic is representing.
 
@@ -219,23 +219,35 @@ These icons are occacsionally used by desktop environments in notifications or i
 
 #### Design approach
 
-See [Applications](https://github.com/NitruxSA/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv#design-approach).
+For 48x48 and 32x32 see [Applications](https://github.com/NitruxSA/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv#design-approach).
+
+For 16x16 see [Actions](https://github.com/NitruxSA/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv#actions).
 
 #### Size
 
-
+The icons are displayed at 48x48, 32x32 and 16x16. When creating icons for all these different sizes *avoid down scaling the original graphic* that is not the correct way to create a new icon for each size, instead, make a new icon from the ground up and accommodate the features of the larger icon into the smaller icon. If you find that not all the detail of the larger icon fits remove those extra bits but make sure to retain the design of the larger icon.
 
 #### Graphic area
 
+For 48x48 and 32x32 see [Applications](https://github.com/NitruxSA/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv#graphic-area).
+
+For 16x16 see [Actions](https://github.com/NitruxSA/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv#actions).
 
 #### Geometry
 
+For 48x48 and 32x32 see [Applications](https://github.com/NitruxSA/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv#geometry-1).
+
+For 16x16 see [Actions](https://github.com/NitruxSA/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv#actions).
 
 #### Borders
 
-See [Applications](https://github.com/NitruxSA/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv#borders).
+For 48x48 and 32x32 see [Applications](https://github.com/NitruxSA/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv#borders).
 
 #### Shadows
+
+For 48x48 and 32x32 see [Applications](https://github.com/NitruxSA/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv#shadows).
+
+It's important that even though the design of the icon features an irregular shape the shadow must be consistent.
 
 ====
 
@@ -250,3 +262,79 @@ See [Applications](https://github.com/NitruxSA/luv-icon-theme/wiki/Design-Docume
 ### Color Palettes
 
 Lüv uses the [Material Design Color Palette from Google](https://www.google.com/design/spec/style/color.html#color-color-palette). The icons are created using Inkscape but Inkscape doesn't come with the appropriate color palette however you can download it from [this repository](https://github.com/drac/Material-Design-Color-Palette-for-Inkscape).
+
+### Color Combinations
+
+*Th following is a recollection of tools and concepts to help non-designers create icons that are consistent with the style rules of this icon theme. It's important to understand these concepts.*
+
+In the visual arts, color theory is a body of practical guidance to color mixing and the visual effects of a specific color combination. There are also definitions (or categories) of colors based on the color wheel: primary color, secondary color and tertiary color.
+
+##### Primary, Secondary, and Tertiary Colors
+
+*Primary colors* are red, yellow, and blue. -- these are colors that cannot be created by combining two other colors.
+
+*Secondary colors*, on the other hand, are the three (green, purple, orange) colors that are formed by combining the primary colors. 
+
+*Tertiary colors* are created when you mix a primary color with secondary color. 
+
+![Color Theory 101: How to Choose the Right Colors for Your Designs
+Written by Bethany Cartwright | @bhopecart](http://cdn2.hubspot.net/hubfs/53/123b.png?t=1463782287132)
+
+*Hue*: Hue is pretty much synonymous to what we actually mean when we said the word “color.” All of the primary and secondary colors, for instance, are “hues.”
+
+*Shade*: You may recognize the term “shade” because it’s used quite often to refer to light and dark versions of the same hue. But actually, a shade is technically the color that you get when you add black to any given hue. The various “shades” just refer to how much black you’re adding.
+
+*Tint*: A tint is the opposite of a shade, but people don't often distinguish between a color’s shade and a color’s tint. You get a different tint when you add white to a color. So, a color can have a range of both shades and tints.
+
+*Tone (or Saturation)*: You can also add both white and black to a color to create a tone. Tone and saturation essentially mean the same thing, but most people will use saturation if they're talking about colors being created for digital images. Tone will be used more often for painting.
+
+![Color Theory 101: How to Choose the Right Colors for Your Designs
+Written by Bethany Cartwright | @bhopecart](http://cdn2.hubspot.net/hub/53/hubfs/00-Blog-Related_Images/types_of_colors.png?t=1463782287132&width=450&height=342)
+
+#### RGB
+
+RGB stands for Red, Green, Blue, and is based on the additive color model of light waves. RGB color models are designed for electronic displays, including computers.
+
+For computers, RGB is created using scales from 0 to 255. So, black would be R=0, G=0, and B=0. White would be R=255, G=255, and B=255.
+
+![Color Theory 101: How to Choose the Right Colors for Your Designs
+Written by Bethany Cartwright | @bhopecart](http://cdn2.hubspot.net/hub/53/hubfs/rgb-1.png?t=1463782287132&width=320&height=304)
+
+#### Analog Colors
+
+The analog colors are those colors which lie on either side of any given color. Often these are color schemes found in nature.
+
+![](http://www.colorsontheweb.com/images/analogous.gif)
+
+The complementary colors are the colors which are directly opposite from one another on the color wheel. Complementary colors are contrasting and stand out against each other. 
+
+![](http://www.colorsontheweb.com/images/complementary.gif)
+
+Split complementary is a color and the analogous colors to its complement color. Using split complementary colors can give you a design with a high degree of contrast, yet still not as extreme as a real complementary color.
+
+![](http://www.colorsontheweb.com/images/split.gif)
+
+Triad colors are three hues equidistant on the color wheel.
+
+![](http://www.colorsontheweb.com/images/triad.gif)
+
+
+##### References
+
+1. [Color theory, Wikipedia](https://en.wikipedia.org/wiki/Color_theory)
+
+2. [Color Theory 101: How to Choose the Right Colors for Your Designs](http://blog.hubspot.com/marketing/color-theory-design#sm.0000zmwqgnjkednmv622rjnvk705k)
+
+3. [Learn the basics of Color Theory, Lifehacker](http://lifehacker.com/learn-the-basics-of-color-theory-to-know-what-looks-goo-1608972072)
+
+====
+
+### Pixel Perfect
+
+
+
+
+
+
+
+
