@@ -358,5 +358,3 @@ Ok, this one is very important. Go and check this feature. Press `Ctrl+Shift+D` 
 1. [PIXEL PERFECT PRECISION HANDBOOK 3](https://ustwo.com/blog/the-ustwo-pixel-perfect-precision-handbook-3/)
 
 2. [How to Master Pixel Perfect Icons](http://iconutopia.com/how-to-design-pixel-perfect-icons/)
-
-
