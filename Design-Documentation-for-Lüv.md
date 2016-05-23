@@ -69,9 +69,9 @@ Not everything is a square, a circle, a rectangle or in a particular shape. For 
 
 These icons use a _baseline_ and this allows them to have different dimensions but still be consistent with each other as their perspectives start from the same point. Icons are symmetric and pixel perfect and use borders to distinguish each element from the one below or above it and from the background of the application itself.
 
-The icons are representative of real world and metaphorical conceptions of the software. Including elements that are linked to the software functionality like UI elements in the icons can make the icons recognizable to the users. There are instances however where it's best to simply adapt the original logo of the software to the style of the rest of the icons.
-
 The _baseline_ is created from the bottom guide set by the graphic area; in 64x64 icons that is 5px from the bottom of the canvas to the top; in 48x48 icons that is 4px and in 32x32 icons that is 2px.
+
+The icons are representative of real world and metaphorical conceptions of the software. Including elements that are linked to the software functionality like UI elements in the icons can make the icons recognizable to the users. There are instances however where it's best to simply adapt the original logo of the software to the style of the rest of the icons.
 
 #### Size
 
