@@ -263,9 +263,7 @@ It's important that even though the design of the icon features an irregular sha
 
 Lüv uses the [Material Design Color Palette from Google](https://www.google.com/design/spec/style/color.html#color-color-palette). The icons are created using Inkscape but Inkscape doesn't come with the appropriate color palette however you can download it from [this repository](https://github.com/drac/Material-Design-Color-Palette-for-Inkscape).
 
-### Color Combinations
-
-*Th following is a recollection of tools and concepts to help non-designers create icons that are consistent with the style rules of this icon theme. It's important to understand these concepts.*
+*The following is a recollection of tools and concepts to help non-designers create icons that are consistent with the style rules of this icon theme. It's important to understand these concepts.*
 
 In the visual arts, color theory is a body of practical guidance to color mixing and the visual effects of a specific color combination. There are also definitions (or categories) of colors based on the color wheel: primary color, secondary color and tertiary color.
 
@@ -291,32 +289,38 @@ Written by Bethany Cartwright | @bhopecart](http://cdn2.hubspot.net/hubfs/53/123
 ![Color Theory 101: How to Choose the Right Colors for Your Designs
 Written by Bethany Cartwright | @bhopecart](http://cdn2.hubspot.net/hub/53/hubfs/00-Blog-Related_Images/types_of_colors.png?t=1463782287132&width=450&height=342)
 
-#### RGB
-
-RGB stands for Red, Green, Blue, and is based on the additive color model of light waves. RGB color models are designed for electronic displays, including computers.
+*RGB* stands for Red, Green, Blue, and is based on the additive color model of light waves. RGB color models are designed for electronic displays, including computers.
 
 For computers, RGB is created using scales from 0 to 255. So, black would be R=0, G=0, and B=0. White would be R=255, G=255, and B=255.
 
 ![Color Theory 101: How to Choose the Right Colors for Your Designs
 Written by Bethany Cartwright | @bhopecart](http://cdn2.hubspot.net/hub/53/hubfs/rgb-1.png?t=1463782287132&width=320&height=304)
 
-#### Analog Colors
-
-The analog colors are those colors which lie on either side of any given color. Often these are color schemes found in nature.
+*The analog colors* are those colors which lie on either side of any given color. Often these are color schemes found in nature.
 
 ![](http://www.colorsontheweb.com/images/analogous.gif)
 
-The complementary colors are the colors which are directly opposite from one another on the color wheel. Complementary colors are contrasting and stand out against each other. 
+*The complementary colors* are the colors which are directly opposite from one another on the color wheel. Complementary colors are contrasting and stand out against each other. 
 
 ![](http://www.colorsontheweb.com/images/complementary.gif)
 
-Split complementary is a color and the analogous colors to its complement color. Using split complementary colors can give you a design with a high degree of contrast, yet still not as extreme as a real complementary color.
+*Split complementary* is a color and the analogous colors to its complement color. Using split complementary colors can give you a design with a high degree of contrast, yet still not as extreme as a real complementary color.
 
 ![](http://www.colorsontheweb.com/images/split.gif)
 
-Triad colors are three hues equidistant on the color wheel.
+*Triad colors* are three hues equidistant on the color wheel.
 
 ![](http://www.colorsontheweb.com/images/triad.gif)
+
+##### Tools
+
+1. [Adobe Color CC](https://color.adobe.com/es/create/color-wheel/)
+
+2. [Coolors](https://coolors.co/)
+
+3. [Paletton](http://paletton.com/)
+
+4. [Color Schemer Online v2](http://www.colorschemer.com/online.html)
 
 
 ##### References
@@ -325,16 +329,34 @@ Triad colors are three hues equidistant on the color wheel.
 
 2. [Color Theory 101: How to Choose the Right Colors for Your Designs](http://blog.hubspot.com/marketing/color-theory-design#sm.0000zmwqgnjkednmv622rjnvk705k)
 
-3. [Learn the basics of Color Theory, Lifehacker](http://lifehacker.com/learn-the-basics-of-color-theory-to-know-what-looks-goo-1608972072)
+3. [Colors on the Web](http://www.colorsontheweb.com/i)
 
 ====
 
 ### Pixel Perfect
 
+Pixel Perfect means that graphics are not blurry. It means that every element and object is aligned to the pixel grid in Inkscape. It means sharp and clear icons for the user desktop. Icons are all about clarity and communication. Blurry icons can’t communicate as good as sharp ones. Simple as that
+
+##### Dimensions
+
+Width and height should be even numbers. It could be of any standard size: 16×16; 22×22; 32×32; 48×48; 64×64 128×128, etc.
+
+##### Units
+
+Pixels. That’s why it’s called pixel perfect, not millimeters perfect
+
+##### Align New Objects to Pixel Grid
+Ok, this one is very important. Go and check this feature. Press `Ctrl+Shift+D` and go to Snap and check *Snap to grids* is set to *Always snap*.
+
+*Use whole object measurements*. This is the key to creating pixel perfect icons. Make sure all the dimensions, object sizes, positioning coordinates, stroke width, etc. are whole numbers. Every single measurement. Avoid any free-hand drawing for regular shapes. Instead, choose an object tool (ellipse, rectangle, etc.) and click on the screen.
+
+*All numbers should be even*. When working on your icons, try to keep your object height and width measurements in even numbers (2, 4, 6, 8, 10, 12, etc..).
 
 
+##### References
 
+1. [PIXEL PERFECT PRECISION HANDBOOK 3](https://ustwo.com/blog/the-ustwo-pixel-perfect-precision-handbook-3/)
 
-
+2. [How to Master Pixel Perfect Icons](http://iconutopia.com/how-to-design-pixel-perfect-icons/)
 
 
