@@ -10,7 +10,7 @@ It features colors from Google’s Material Design color palette but **they're n
 
 # Releases
 
-The latest release is version 0.4 - that is the latest *release* but the repository is updated everyday with the occassional time off on weekends.
+The latest release is version 0.4 - that is the latest *release* but the repository is updated regularly with the occassional time off on weekends.
 
 Releases are tagged when there's enough portions of the theme done. It's recommended that **you clone the repository** rather than downloading the tagged released file if you want to enjoy the icon theme fully.
 
