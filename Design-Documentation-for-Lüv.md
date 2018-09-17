@@ -3,29 +3,29 @@
 Lüv features two styles of icons:
 
 * Monochrome icons for actions, buttons, sidebars, panels and contextual menus; and
-* Colorful icons for folders, applications, categories and mime types. 
+* Colorful icons for folders, applications, categories, and mime types. 
 
-Monochrome icons are simple and user-friendly. These icons are highly simplified in nature for use at small sizes. Colorful icons are more literal, but they can also be metaphorical. These icons have more complex designs that allow users to instantly recognize the concept that the graphic is representing.
+Monochrome icons are simple and user-friendly. These icons are highly simplified in nature for use at small sizes. Colorful images are more literal, but they can also be metaphorical. These icons have more complex designs that allow users to recognize the concept that the graphic is representing instantly.
 
 Be mindful of how icons are used in specific components in an interface, like the application toolbar, buttons, or dialog windows where icons will inevitably vary in their size and design.
 
-Each icon is created using our design guidelines to depict in simple and minimal forms the universal concepts used commonly throughout a UI.
+Each icon is created using our design guidelines to depict in minimal and straightforward forms the universal concepts used commonly throughout a UI.
 
 ====
 
 ### Actions
 
-These icons are used to represent common actions like delete, print, and save. The design of `action` icons is simple, modern and friendly. Each icon is reduced to its minimal form, with every idea edited to its essence.
+These icons are used to represent everyday actions like delete, print, and save. The design of `action` icons is simple, modern and friendly. Each image is reduced to its minimal form, with every idea edited to its essence.
 
 #### Design principles
 
-Shapes are thin and geometric. Symmetry and consistency of shapes give the icons a unique quality, while keeping them simple and functional.
+Shapes are thin and geometric. Symmetry and consistency of forms give the icons a unique quality while keeping them simple and functional.
 
-Icons must fit within a squared area set by the _icon grid_. Icons should be pixel perfect, this means that all objects must be aligned to the _pixel grid_. You can enable the pixel grid by pressing `Shift+3` on Inkscape.
+Icons must fit within a squared area set by the _icon grid_. Icons should be pixel perfect; this means that all objects must be aligned to the _pixel grid_. You can enable the pixel grid by pressing `Shift+3` on Inkscape.
 
 #### Size
 
-`Action` icons are displayed at 16px, 22px and 24px. When creating icons it’s important to zoom-in for precision and also to make sure that _Snap to grid_ is set to *always* in the _Document Properties_.
+`Action` icons are displayed at 16px, 22px and 24px. When creating icons, it’s important to zoom-in for precision and also to make sure that _Snap to grid_ is set to *always* in the _Document Properties_.
 
 Inkscape provides a preview mode where you can visualize the icon in 16px, 24px, 32px, 48px and 128px. To visualize 22px icons change the document size to 24px, edit the icon and change it back to 22px.
 
@@ -35,13 +35,13 @@ The icon grid has been developed to facilitate consistency and establish a clear
 
 #### Graphic area
 
-Overall the graphic elements should fit within a 16x16 area in 22x22 and 24x24 icons and a 12x12 area in 16x16 icons, however, in cases where the graphic is wider it can use up to 22px or 24px for 22x22 and 24px icons or 12px for 16x16px icons. Graphic elements need to keep the proper aspect ratio of what they're representing. Icons at all times have to have the same height of 16px for 22x22 and 24x24 icons and 12px for 16x16 icons.
+Overall the graphics elements should fit within a 16x16 area in 22x22 and 24x24 icons and a 12x12 area in 16x16 icons, however, in cases where the graphic is wider it can use up to 22px or 24px for 22x22 and 24px icons or 12px for 16x16px icons. Graphic elements need to keep the proper aspect ratio of what they're representing. Icons at all times have to have the same height of 16px for 22x22 and 24x24 icons and 12px for 16x16 icons.
 
-> When adding symbols to graphics such as "+", "-", etc. they should be placed at the bottom right corner of the bigger graphic and there must at least 2px of clearance between each element for 22x22 and 24x24 icons and 1px for 16x16 icons. The symbols should have a size of 6x6 for 22x22 and 24x24 icons and 5x5 for 16x16 icons.
+> When adding symbols to graphics such as "+," "-," etc. they should be placed at the bottom right corner of the bigger graphics and there must at least 2px of clearance between each element for 22x22 and 24x24 icons and 1px for 16x16 icons. The symbols should have a size of 6x6 for 22x22 and 24x24 icons and 5x5 for 16x16 icons.
 
 #### Geometry
 
-`Action` icons consist of squares, rectangles and in some cases circles. This small palette of universal and simple elements make it easier to systematize their placement on the icon grid.
+`Action` icons consist of squares, rectangles and in some cases circles. This small palette of universal and straightforward elements make it easier to systematize their placement on the icon grid.
 
 #### Strokes
 
@@ -51,7 +51,7 @@ Overall the graphic elements should fit within a 16x16 area in 22x22 and 24x24 i
 
 ### Symbolic icons for GTK 3
 
-Symbolic icons are the same as 16x16 icons and therefore follow the same rules for their design. These icons however use a specific color: `#bebebe` which allows these icons to change color depending on the GTK theme used. If this color is not used then *icons will not change their color*.
+Symbolic icons are the same as 16x16 icons and therefore follow the same rules for their design. These icons, however, use a specific color: `#bebebe` which allows these icons to change color depending on the GTK theme used. If this color is not used then *icons will not change their color*.
 
 ====
 
@@ -59,27 +59,27 @@ Symbolic icons are the same as 16x16 icons and therefore follow the same rules f
 
 Designing an icon for your application lets you showcase your app to users. In the desktop, an icon is the first introduction that users have to your app. The icon also appears on the application menu as a way for users to open your app.
 
-App icons are an essential vehicle for communicating your software. Simple, bold, and friendly, they communicate the core idea and intent of a software.
+App icons are an essential vehicle for communicating your software. Simple, bold, and friendly, they describe the core idea and intent of a software.
 
 #### Design approach
 
-`Application` icon design is created by incorporating flat design and skeuomorphism. The basic design principle is that of consistency and it’s based on Android’s community motto: *Be together not the same*. Icons use a baseline and this will allow the icons to have different dimensions but still be consistent with each other.
+`Application` icon design is created by incorporating flat design and skeuomorphism. The basic design principle is that of consistency, and it’s based on Android’s community motto: *Be together not the same*. Icons use a baseline, and this will allow the icons to have different dimensions but still be consistent with each other.
 
-Not everything is a square, a circle, a rectangle or in a particular shape. For instance Inkscape. Inkscape would’ve been replaced for something more generic instead the icon is based off the original logo and retains many of the features of the logo however it is consistent with the rest of the icons. In other cases like VLC change comes by re-imagining the application’s interface and keeping a particular trait of their branding: the orange color.
+Not everything is a square, a circle, a rectangle or in a particular shape. For instance Inkscape. Inkscape would’ve been replaced for something more generic instead the icon is based off the original logo and retains many of the features of the logo however it is consistent with the rest of the figures. In other cases like VLC change comes by re-imagining the application’s interface and keeping a particular trait of their branding: the orange color.
 
-These icons use a _baseline_ and this allows them to have different dimensions but still be consistent with each other as their perspectives start from the same point. Icons are symmetric and pixel perfect and use borders to distinguish each element from the one below or above it and from the background of the application itself.
+These icons use a _baseline_, and this allows them to have different dimensions but still be consistent with each other as their perspectives start from the same point. Icons are symmetric and pixel perfect and use borders to distinguish each element from the one below or above it and from the background of the application itself.
 
-The _baseline_ is created from the bottom guide set by the graphic area; in 64x64 icons that is 5px from the bottom of the canvas to the top; in 48x48 icons that is 4px and in 32x32 icons that is 2px.
+The _baseline_ is created from the bottom guide set by the graphics area; in 64x64 icons that is 5px from the bottom of the canvas to the top; in 48x48 icons that is 4px and in 32x32 icons that is 2px.
 
-The icons are representative of real world and metaphorical conceptions of the software. Including elements that are linked to the software functionality like UI elements in the icons can make the icons recognizable to the users. There are instances however where it's best to simply adapt the original logo of the software to the style of the rest of the icons.
+The icons are representative of the real world and metaphorical conceptions of the software. Including elements that are linked to the software functionality like UI elements in the icons can make the images recognizable to the users. There are instances, however, where it's best to adapt the original logo of the software to the style of the rest of the icons.
 
 #### Size
 
-`Application` icons are displayed at 256x256, 128x128, 64x64, 48x48, 32x32, 24x24, 22x22 and 16x16. When creating icons for all these different sizes *avoid down scaling the original graphic* that is not the correct way to create a new icon for each size, instead, make a new icon from the ground up and accommodate the features of the larger icon into the smaller icon. If you find that not all the detail of the larger icon fits remove those extra bits but make sure to retain the design of the larger icon.
+`Application` icons are displayed at 256x256, 128x128, 64x64, 48x48, 32x32, 24x24, 22x22 and 16x16. When creating icons for all these different sizes *avoid downscaling the original graphics* that is not the correct way to create a new icon for each size, instead, make a new icon from the ground up and accommodate the features of the larger icon into the smaller icon. Minimize the number of details in the icon as the size gets smaller.
 
 #### Graphic area
 
-The graphic area for `application` icons will vary from size to size and form icon to icon. Unlike `action` icons `application` icons don't have to fit inside the defined area but this area is to serve as boundaries to create the graphic.
+The graphic area for `application` icons will vary from size to size and form icon to icon. Unlike `action` icons `application` icons don't have to fit inside the defined area, but this area is to serve as boundaries to create the graphic.
 
 * 64x64: Create a new document; set the document size to 64x64, use the rectangle tool to draw a 54x54 square and center it; convert the object to guides by pressing `Shift+G`.
 * 48x48: Create a new document; set the document size to 48x48, use the rectangle tool to draw a 40x40 square and center it; convert the object to guides by pressing `Shift+G`.
@@ -87,11 +87,11 @@ The graphic area for `application` icons will vary from size to size and form ic
 
 #### Geometry
 
-`Application` icons use squares and rectangles that have a radii of 3px, 2px, 1px and 0px or circles. Applying the correct radii is dependent on the size of the icon and how many elements are already layered in the canvas. For instance: In a 64x64 icon the *root element* will have corners with a radii of 3px and the element above it will have a radii of 2px. For 48x48 and 32x32 icons the *root element* has a radii of 2px and the element above will have a radii of 1px.
+`Application` icons use squares and rectangles that have a radii of 3px, 2px, 1px and 0px or circles. Applying the correct radii is dependent on the size of the icon and how many elements are already layered in the canvas. For instance: In a 64x64 icon the *root element* will have corners with a radius of 3px and the element above it will have a radius of 2px. For 48x48 and 32x32 icons the *root element* has a radius of 2px and the element above will have a radius of 1px.
 
 > The visual discrepancy that results in having both elements with the same radii is notable and causes the icon to lose consistency with the styling.
 
-Height and width in rectangular icons can vary but the height doesn't have to exceed the *graphic area*. That means that for example: icons can't exceed 54px height but can have between 54 and 64px in width in 64x64 icons. 
+Height and width in rectangular icons can vary, but the height doesn't have to exceed the * visible area*. That means that for example icons can't exceed 54px height but can have between 54 and 64px in width in 64x64 icons. 
 
 The diameter of circular icons is **fixed**:
 
@@ -101,11 +101,11 @@ The diameter of circular icons is **fixed**:
 
 #### Borders
 
-`Application` icons use 1px borders to differentiate elements from each other and the application background. At all times the border must be 1px. The border is created by drawing a larger or bigger element and then a smaller element above it and not by using the border that Inkscape adds to the elements. The border color is darker than the element above it, using the [HSL color model](https://en.wikipedia.org/wiki/HSL_and_HSV) the border has a lower  _lightning_ value of -10 than the element above which is lighter.
+`Application` icons use 1px borders to differentiate elements from each other and the application background. At all times the border must be 1px. The border is created by drawing a more significant or more prominent element and then a smaller element above it and not by using the border that Inkscape adds to the elements. The border color is darker than the element above it, using the [HSL color model](https://en.wikipedia.org/wiki/HSL_and_HSV) the border has a lower _lightning _ value of -10 than the element above which is lighter.
 
 #### Shadows
 
-`Application` icons use **drop shadows** to accentuate their shape from the background of the application or the application launcher. The most prominent shadow is the shadow of the *root element*. The shadow of this element is divide in 3 objects but the size, the radii of its corners and the starting point of the gradient is different from size to size. The shadow of the *root element* is also determined by the shape of the icon, whether is a regular shape like a square, rectangle or a circle or an irregular shape like a rhombus.
+`Application` icons use **drop shadows** to accentuate their shape from the background of the application or the application launcher. The most prominent shadow is the shadow of the *root element*. The shadow of this element is a divide in 3 objects, but the size, the radii of its corners and the starting point of the gradient are different from size to an extent. The shadow of the *root element* is also determined by the shape of the icon, whether it is a regular shape like a square, rectangle or a circle or an irregular shape like a rhombus.
 
 *For regular shapes*:
 
@@ -119,7 +119,7 @@ The diameter of circular icons is **fixed**:
 
 * Circles:
 
-  * Draw a circle of the same diameter of the *root element*; press `G` to use the *Gradient* tool and apply a *radial gradient*; create a new stop at the end of the gradient so that there's 3 stops; color the first stop of the *radial gradient* `#000000` with 255 Alpha value; drag the *middle stop* 2px before the final stop and color it `#000000` with 127 Alpha value; select the *last stop* and color it `#000000` with 0 Alpha value;
+  * Draw a circle of the same diameter of the *root element*; press `G` to use the *Gradient* tool and apply a *radial gradient*; create a new stop at the end of the gradient so that there are 3 stops; color the first stop of the *radial gradient* `#000000` with 255 Alpha value; drag the *middle stop* 2px before the final stop and color it `#000000` with 127 Alpha value; select the *last stop* and color it `#000000` with 0 Alpha value;
 
     * *64x64*: Move the element 3px above the bottom edge of the canvas.
     * *48x48*: Move the element 2px above the bottom edge of the canvas.
@@ -127,7 +127,7 @@ The diameter of circular icons is **fixed**:
 
 *For irregular shapes*:
 
-  * After completing the design press `Ctrl++` to create a union of the paths that conform the icon; divide the resulting element(s) accordingly to create the shadow; use linear or radial gradients as appropriate with the necessary stops to create the same effect of drop shadow as the other icons.
+  * After completing the design press `Ctrl++` to create a union of the paths that form the icon; divide the resulting element(s) accordingly to generate the shadow; use linear or radial gradients as appropriate with the necessary steps to create the same effect of drop shadow as the other icons.
 
     * *64x64*: Move the element 3px above the bottom edge of the canvas.
     * *48x48*: Move the element 2px above the bottom edge of the canvas.
@@ -147,15 +147,15 @@ See [Applications](https://github.com/NitruxSA/luv-icon-theme/wiki/Design-Docume
 
 #### Size
 
-The icons are displayed at 32x32, 24x24, 22x22 and 16x16. When creating icons for all these different sizes *avoid down scaling the original graphic* that is not the correct way to create a new icon for each size, instead, make a new icon from the ground up and accommodate the features of the larger icon into the smaller icon. If you find that not all the detail of the larger icon fits remove those extra bits but make sure to retain the design of the larger icon.
+The icons are displayed at 32x32, 24x24, 22x22 and 16x16. When creating icons for all these different sizes *avoid downscaling the original graphic* that is not the correct way to create a new icon for each size, instead, make a new icon from the ground up and accommodate the features of the larger icon into the smaller icon. Minimize the number of details in the icon as the size gets smaller.
 
 #### Graphic area
 
-The graphic area for `application` icons will vary from size to size and form icon to icon. Unlike `action` icons `application` icons don't have to fit inside the defined area but this area is to serve as boundaries to create the graphic.
+The graphic area for `application` icons will vary from size to size and form icon to icon. Unlike `action` icons `application` icons don't have to fit inside the defined area, but this area is to serve as boundaries to create the graphic.
 
 * 32x32: Create a new document; set the document size to 32x32, use the rectangle tool to draw a 28x28 square and center it; convert the object to guides by pressing `Shift+G`.
 * 24x24: Create a new document; set the document size to 24x24, use the rectangle tool to draw a 20x20 square and center it; convert the object to guides by pressing `Shift+G`.
-* 22x22: Create a new document; set the document size to 22x22, use the rectangle tool to draw a 18x18 square and center it; convert the object to guides by pressing `Shift+G`.
+* 22x22: Create a new document; set the document size to 22x22, use the rectangle tool to draw an 18x18 square and center it; convert the object to guides by pressing `Shift+G`.
 * 16x16: Create a new document; set the document size to 16x16, use the rectangle tool to draw a 14x14 square and center it; convert the object to guides by pressing `Shift+G`.
 
 #### Geometry
@@ -202,7 +202,7 @@ See [Applications](https://github.com/NitruxSA/luv-icon-theme/wiki/Design-Docume
 
 *For irregular shapes*:
 
-  * After completing the design press `Ctrl++` to create a union of the paths that conform the icon; divide the resulting element(s) accordingly to create the shadow; use linear or radial gradients as appropriate with the necessary stops to create the same effect of drop shadow as the other icons.
+  * After completing the design press `Ctrl++` to create a union of the paths that for the icon; divide the resulting element(s) accordingly to generate the shadow; use linear or radial gradients as appropriate with the necessary steps to create the same effect of drop shadow as the other icons.
 
     * *32x32*: Move the three elements to the bottom edge of the canvas.
     * *24x24*: Move the three elements to the bottom edge of the canvas.
@@ -215,7 +215,7 @@ It's important that even though the design of the icon features an irregular sha
 
 ### Devices
 
-These icons are occacsionally used by desktop environments in notifications or in some applications like Gnome Disks, Partition Manager, the Unity launcher, Plasma 5 System Settings, various file managers side panels and are used to display devices like hard drives, optical drives, CPU, RAM, input peripherals, etc.
+These icons are occasionally used by desktop environments in notifications or in some applications like Gnome Disks, Partition Manager, the Unity launcher, Plasma 5 System Settings, various file managers side panels and are used to display devices like hard drives, optical drives, CPU, RAM, input peripherals, etc.
 
 #### Design approach
 
@@ -225,7 +225,7 @@ For 16x16 see [Actions](https://github.com/NitruxSA/luv-icon-theme/wiki/Design-D
 
 #### Size
 
-The icons are displayed at 48x48, 32x32 and 16x16. When creating icons for all these different sizes *avoid down scaling the original graphic* that is not the correct way to create a new icon for each size, instead, make a new icon from the ground up and accommodate the features of the larger icon into the smaller icon. If you find that not all the detail of the larger icon fits remove those extra bits but make sure to retain the design of the larger icon.
+The icons are displayed at 48x48, 32x32 and 16x16. When creating icons for all these different sizes *avoid downscaling the original graphic* that is not the correct way to create a new icon for each size, instead, make a new icon from the ground up and accommodate the features of the larger icon into the smaller icon. Minimize the number of details in the icon as the size gets smaller.
 
 #### Graphic area
 
@@ -261,11 +261,11 @@ It's important that even though the design of the icon features an irregular sha
 
 ### Color Palettes
 
-Lüv uses the [Material Design Color Palette from Google](https://www.google.com/design/spec/style/color.html#color-color-palette). The icons are created using Inkscape but Inkscape doesn't come with the appropriate color palette however you can download it from [this repository](https://github.com/drac/Material-Design-Color-Palette-for-Inkscape).
+Lüv uses the [Material Design Color Palette from Google](https://www.google.com/design/spec/style/color.html#color-color-palette). The icons are created using Inkscape, but Inkscape doesn't come with the appropriate color palette however you can download it from [this repository](https://github.com/drac/Material-Design-Color-Palette-for-Inkscape).
 
 *The following is a recollection of tools and concepts to help non-designers create icons that are consistent with the style rules of this icon theme. It's important to understand these concepts.*
 
-In the visual arts, color theory is a body of practical guidance to color mixing and the visual effects of a specific color combination. There are also definitions (or categories) of colors based on the color wheel: primary color, secondary color and tertiary color.
+In the visual arts, color theory is a body of practical guidance to color mixing and the visual effects of a specific color combination. There are also definitions (or categories) of colors based on the color wheel: primary color, secondary color, and tertiary color.
 
 ##### Primary, Secondary, and Tertiary Colors
 
@@ -278,13 +278,13 @@ In the visual arts, color theory is a body of practical guidance to color mixing
 ![Color Theory 101: How to Choose the Right Colors for Your Designs
 Written by Bethany Cartwright | @bhopecart](http://cdn2.hubspot.net/hubfs/53/123b.png?t=1463782287132)
 
-*Hue*: Hue is pretty much synonymous to what we actually mean when we said the word “color.” All of the primary and secondary colors, for instance, are “hues.”
+*Hue*: Hue is pretty much synonymous with what we mean when we said the word “color.” All of the primary and secondary colors, for instance, are “hues.”
 
-*Shade*: You may recognize the term “shade” because it’s used quite often to refer to light and dark versions of the same hue. But actually, a shade is technically the color that you get when you add black to any given hue. The various “shades” just refer to how much black you’re adding.
+*Shade*: You may recognize the term “shade” because it’s used quite often to refer to light and dark versions of the same hue. But actually, a shade is technically the color that you get when you add black to any given hue. The various “shades” refer to how much black you’re adding.
 
-*Tint*: A tint is the opposite of a shade, but people don't often distinguish between a color’s shade and a color’s tint. You get a different tint when you add white to a color. So, a color can have a range of both shades and tints.
+*Tint*: A tint is the opposite of shade, but people don't often distinguish between a color’s tone and a color’s hue. You get a different tint when you add white to color. So, color can have a range of both shades and tints.
 
-*Tone (or Saturation)*: You can also add both white and black to a color to create a tone. Tone and saturation essentially mean the same thing, but most people will use saturation if they're talking about colors being created for digital images. Tone will be used more often for painting.
+*Tone (or Saturation)*: You can also add both white and black to a color to create a tone. Tone and saturation essentially mean the same thing, but most people will use saturation if they're talking about colors being designed for digital images. A tone will be used more often for painting.
 
 ![Color Theory 101: How to Choose the Right Colors for Your Designs
 Written by Bethany Cartwright | @bhopecart](http://cdn2.hubspot.net/hub/53/hubfs/00-Blog-Related_Images/types_of_colors.png?t=1463782287132&width=450&height=342)
@@ -304,7 +304,7 @@ Written by Bethany Cartwright | @bhopecart](http://cdn2.hubspot.net/hub/53/hubfs
 
 ![](http://www.colorsontheweb.com/images/complementary.gif)
 
-*Split complementary* is a color and the analogous colors to its complement color. Using split complementary colors can give you a design with a high degree of contrast, yet still not as extreme as a real complementary color.
+*Split complementary* is a color and the analogous colors to its complementary color. Using split complementary colors can give you a design with a high degree of contrast, yet still not as extreme as a real complementary color.
 
 ![](http://www.colorsontheweb.com/images/split.gif)
 
@@ -346,9 +346,9 @@ Width and height should be even numbers. It could be of any standard size: 16×1
 Pixels. That’s why it’s called pixel perfect, not millimeters perfect
 
 ##### Align New Objects to Pixel Grid
-Ok, this one is very important. Go and check this feature. Press `Ctrl+Shift+D` and go to Snap and check *Snap to grids* is set to *Always snap*.
+Ok, this one is significant. Go and check this feature. Press `Ctrl+Shift+D` and go to Snap and check *Snap to grids* is set to *Always snap*.
 
-*Use whole object measurements*. This is the key to creating pixel perfect icons. Make sure all the dimensions, object sizes, positioning coordinates, stroke width, etc. are whole numbers. Every single measurement. Avoid any free-hand drawing for regular shapes. Instead, choose an object tool (ellipse, rectangle, etc.) and click on the screen.
+*Use whole object measurements* is the key to creating pixel perfect icons. Make sure all the dimensions, object sizes, positioning coordinates, stroke width, etc. are whole numbers. Every single measurement. Avoid any free-hand drawing for regular shapes. Instead, choose an object tool (ellipse, rectangle, etc.) and click on the screen.
 
 *All numbers should be even*. When working on your icons, try to keep your object height and width measurements in even numbers (2, 4, 6, 8, 10, 12, etc..).
 
