@@ -10,9 +10,9 @@ It features colors from Google’s Material Design color palette but **they're n
 
 # Releases
 
-The latest release is version 0.4 - that is the latest *release* but the repository is updated regularly with the occassional time off on weekends.
+The latest release is version 0.4 - that is the latest *release* but the repository is updated regularly with the occasional time off on weekends.
 
-Releases are tagged when there's enough portions of the theme done. It's recommended that **you clone the repository** rather than downloading the tagged released file if you want to enjoy the icon theme fully.
+Releases are tagged when there are enough portions of the theme done. It's recommended that **you clone the repository** rather than downloading the labeled released file if you want to enjoy the icon theme fully.
 
 # Installing and Updates
 
@@ -30,7 +30,7 @@ Lüv works on every desktop that follows the freedesktop standards.
 
 If you find any of those cases read the [README](https://github.com/Nitrux/luv-icon-theme/blob/master/README.md) to properly report a missing icon.
 
-* if the icon is in the theme and it's still not showing up please contact the developer of that software and kindly suggest to not use absolute paths in their launchers. You may use [Hardcoded Icon Fixer](https://github.com/Foggalong/hardcode-fixer) to resolve this problem in the meantime.
+* if the icon is in the theme and it's still not showing up, please contact the developer of that software and kindly suggest to not use absolute paths in their launchers. You may use [Hardcoded Icon Fixer](https://github.com/Foggalong/hardcode-fixer) to resolve this problem in the meantime.
 
 It's very important that issues have all of the information listed in the [README](https://github.com/Nitrux/luv-icon-theme/blob/master/README.md). *If your issue doesn't have all the information required* **it won't be fixed**.
 
@@ -39,12 +39,12 @@ It's very important that issues have all of the information listed in the [READM
 Lüv will eventually contain icons for all desktop environments; all recent versions that is. That basically means three things:
 
 * No.1: Lüv will not have a bazillion icons. Many of those icons are no longer needed by the recent versions of said desktop environments.
-* No.2: Lüv won't ship with 6 versions (sizes) of some icons, why? because doing that makes developers not use icons properly, using an icon from the `/actions` folder as an application icon or vice versa because "it works" is bad practice. Icons should be selected depending on where they will be used in the interface and not at random.
+* No.2: Lüv won't ship with 6 versions (sizes) of some icons, why? Because doing that makes developers not use icons properly, using an icon from the `/actions` folder as an application icon or vice versa because "it works" is bad practice. Icons should be selected depending on where they will be used in the interface and not at random.
 * No.3: The icons that are added to the theme are exactly those that are required. No more no less.
 
 # Using it in GTK 3 Systems
 
-Gnome Shell, Cinnamon, Budgie and Pantheon use symbolic icons. Lüv ships with symbolic icons but they're not used by default. You can enable them by opening the `index.theme` file inside Lüv and Lüv Dark, scrolling to the bottom of the file and following the instructions there.
+Gnome Shell, Cinnamon, Budgie and Pantheon use symbolic icons. Lüv ships with symbolic icons but they're not used by default. You can enable them by opening the file`index.theme` inside Lüv and Lüv Dark, scrolling to the bottom and following the instructions there.
 
 # Using it in GTK 2 Systems
 
@@ -72,13 +72,13 @@ Under the following terms:
 * Attribution — You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.
 * ShareAlike — If you remix, transform, or build upon the material, **you must distribute your contributions under the same license as the original**.
 
-> Not version 3.0, not GPL, not LPGL, not BY-NC or any other license. It should be the same license. **If you fail to comply with this Public License, then your rights under this Public License terminate automatically**.
+> Not version 3.0, not GPL, not LGPL, not BY-NC or any other license. It should be the same license. **If you fail to comply with this Public License, then your rights under this Public License terminate automatically**.
 
 The full license text is included in the [LICENSE](https://github.com/Nitrux/luv-icon-theme/blob/master/L%C3%BCv/LICENSE) file inside the theme's folders and should be included in distributed packages.
 
 The wallpapers included in the repository are also licensed under the [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/).
 
-Visit this [link](https://wiki.creativecommons.org/wiki/Best_practices_for_attribution) to know how to properly give Attribution.
+Visit this [link](https://wiki.creativecommons.org/wiki/Best_practices_for_attribution) to know how to give Attribution properly.
 
 # Derivatives
 
