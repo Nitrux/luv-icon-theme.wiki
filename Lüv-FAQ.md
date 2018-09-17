@@ -16,7 +16,7 @@ Releases are tagged when there's enough portions of the theme done. It's recomme
 
 # Installing and Updates
 
-See [README](https://github.com/NitruxSA/luv-icon-theme/blob/master/README.md) for install instructions. Binary packages *are not available*. To update simply issue the command `git pull` where you've cloned the repository.
+See [README](https://github.com/Nitrux/luv-icon-theme/blob/master/README.md) for install instructions. Binary packages *are not available*. To update simply issue the command `git pull` where you've cloned the repository.
 
 *Tip: Clone the repository and create links in `/usr/share/icons` or `~/.icons` or `~/.local/share/icons` pointing to the folders from  your local clone and use the command `git pull` to update the theme.*
 
@@ -28,11 +28,11 @@ Lüv works on every desktop that follows the freedesktop standards.
 * if an icon is the default application icon, it's missing. *Report it*.
 * If an icon is from the environment default icons like Adwaita, Breeze or Oxygen, it's missing. *Report it*.
 
-If you find any of those cases read the [README](https://github.com/NitruxSA/luv-icon-theme/blob/master/README.md) to properly report a missing icon.
+If you find any of those cases read the [README](https://github.com/Nitrux/luv-icon-theme/blob/master/README.md) to properly report a missing icon.
 
 * if the icon is in the theme and it's still not showing up please contact the developer of that software and kindly suggest to not use absolute paths in their launchers. You may use [Hardcoded Icon Fixer](https://github.com/Foggalong/hardcode-fixer) to resolve this problem in the meantime.
 
-It's very important that issues have all of the information listed in the [README](https://github.com/NitruxSA/luv-icon-theme/blob/master/README.md). *If your issue doesn't have all the information required* **it won't be fixed**.
+It's very important that issues have all of the information listed in the [README](https://github.com/Nitrux/luv-icon-theme/blob/master/README.md). *If your issue doesn't have all the information required* **it won't be fixed**.
 
 # Completeness
 
@@ -56,9 +56,9 @@ No extra steps needed.
 
 # Contributions
 
-You can begin to contribute icons to the icon theme by following the [**Documentation**](https://github.com/NitruxSA/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv) in the wiki.
+You can begin to contribute icons to the icon theme by following the [**Documentation**](https://github.com/Nitrux/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv) in the wiki.
 
-If you have an icon to contribute to the theme create a pull request. *This is the only way we can review your work*. If you have doubts about the [**Documentation**](https://github.com/NitruxSA/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv) create an issue.
+If you have an icon to contribute to the theme create a pull request. *This is the only way we can review your work*. If you have doubts about the [**Documentation**](https://github.com/Nitrux/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv) create an issue.
 
 # Licensing and Distribution
 
@@ -74,7 +74,7 @@ Under the following terms:
 
 > Not version 3.0, not GPL, not LPGL, not BY-NC or any other license. It should be the same license. **If you fail to comply with this Public License, then your rights under this Public License terminate automatically**.
 
-The full license text is included in the [LICENSE](https://github.com/NitruxSA/luv-icon-theme/blob/master/L%C3%BCv/LICENSE) file inside the theme's folders and should be included in distributed packages.
+The full license text is included in the [LICENSE](https://github.com/Nitrux/luv-icon-theme/blob/master/L%C3%BCv/LICENSE) file inside the theme's folders and should be included in distributed packages.
 
 The wallpapers included in the repository are also licensed under the [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/).
 
@@ -82,11 +82,11 @@ Visit this [link](https://wiki.creativecommons.org/wiki/Best_practices_for_attri
 
 # Derivatives
 
-The license as explained above allows you to do *whatever you want* as long as you comply with its terms but we _**strongly and fully recommend**_ that you follow the provided [**Documentation**](https://github.com/NitruxSA/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv) to create derivative work since we would like that derivative works tried to maintain the same standard of quality that we've set for the theme ourselves.
+The license as explained above allows you to do *whatever you want* as long as you comply with its terms but we _**strongly and fully recommend**_ that you follow the provided [**Documentation**](https://github.com/Nitrux/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv) to create derivative work since we would like that derivative works tried to maintain the same standard of quality that we've set for the theme ourselves.
 
 # Notes
 
 * Lüv is only available in SVG form and there are no plans to export it to raster images like PNGs.
 * Lüv is a production-ready icon theme and there's no need for compiling or building at all.
-* Lüv is _**free and gratis artwork**_ but living costs are not. If you are able, please, consider sponsoring its development. You can do so by going here: http://uriherrera.com/sponsor/ and selecting an amount you're comfortable with.
-* If you're looking for Flattr it's available to download from [here](https://github.com/NitruxSA/luv-icon-theme/releases).
+* Lüv is _**free and gratis artwork**_ but living costs are not. If you are able, please, consider sponsoring its development. You can do so by going here: http://nxos.org/sponsor/ and selecting an amount you're comfortable with.
+* If you're looking for Flattr it's available to download from [here](https://github.com/Nitrux/luv-icon-theme/releases).
