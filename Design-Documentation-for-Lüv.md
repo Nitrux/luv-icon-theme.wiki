@@ -2,12 +2,12 @@
 
 Lüv features two styles of icons:
 
-* Monochrome icons for actions, buttons, sidebars, panels and contextual menus; and
+* Monochrome images for actions, buttons, sidebars, panels and contextual menus; and
 * Colorful icons for folders, applications, categories, and mime types. 
 
-Monochrome icons are simple and user-friendly. These icons are highly simplified in nature for use at small sizes. Colorful images are more literal, but they can also be metaphorical. These icons have more complex designs that allow users to recognize the concept that the graphic is representing instantly.
+Monochrome icons are simple and user-friendly, these icons are highly simplified in nature for use at small sizes, while colorful images are more literal, but they can also be metaphorical, these icons have more complex designs that allow users to recognize the concept that the graphic is representing instantly.
 
-Be mindful of how icons are used in specific components in an interface, like the application toolbar, buttons, or dialog windows where icons will inevitably vary in their size and design.
+Be mindful of how icons are used in specific components in an interface, like the application toolbar, buttons, or dialog windows where images will inevitably vary in their size and design.
 
 Each icon is created using our design guidelines to depict in minimal and straightforward forms the universal concepts used commonly throughout a UI.
 
@@ -21,7 +21,7 @@ These icons are used to represent everyday actions like delete, print, and save.
 
 Shapes are thin and geometric. Symmetry and consistency of forms give the icons a unique quality while keeping them simple and functional.
 
-Icons must fit within a squared area set by the _icon grid_. Icons should be pixel perfect; this means that all objects must be aligned to the _pixel grid_. You can enable the pixel grid by pressing `Shift+3` on Inkscape.
+Icons must fit within a squared area set by the _icon grid_. Images should be pixel perfect; this means that all objects must be aligned to the _pixel grid_. You can enable the pixel grid by pressing `Shift+3` on Inkscape.
 
 #### Size
 
@@ -37,7 +37,7 @@ The icon grid has been developed to facilitate consistency and establish a clear
 
 Overall the graphics elements should fit within a 16x16 area in 22x22 and 24x24 icons and a 12x12 area in 16x16 icons, however, in cases where the graphic is wider it can use up to 22px or 24px for 22x22 and 24px icons or 12px for 16x16px icons. Graphic elements need to keep the proper aspect ratio of what they're representing. Icons at all times have to have the same height of 16px for 22x22 and 24x24 icons and 12px for 16x16 icons.
 
-> When adding symbols to graphics such as "+," "-," etc. they should be placed at the bottom right corner of the bigger graphics and there must at least 2px of clearance between each element for 22x22 and 24x24 icons and 1px for 16x16 icons. The symbols should have a size of 6x6 for 22x22 and 24x24 icons and 5x5 for 16x16 icons.
+> When adding symbols to graphics such as "+," "-," etc. they should be placed at the bottom right corner of the bigger graphics and there must at least 2px of clearance between each element for 22x22 and 24x24 icons and 1px for 16x16 icons. The symbols should have a size of 6x6 for 22x22 and 24x24 images and 5x5 for 16x16 icons.
 
 #### Geometry
 
@@ -51,27 +51,27 @@ Overall the graphics elements should fit within a 16x16 area in 22x22 and 24x24 
 
 ### Symbolic icons for GTK 3
 
-Symbolic icons are the same as 16x16 icons and therefore follow the same rules for their design. These icons, however, use a specific color: `#bebebe` which allows these icons to change color depending on the GTK theme used. If this color is not used then *icons will not change their color*.
+Symbolic icons are the same as 16x16 icons and therefore follow the same rules for their design. These icons, however, use a specific color: `#bebebe` which allows these icons to change color depending on the GTK theme used. If this color is not used then * icons will not change their color*.
 
 ====
 
 ### Applications
 
-Designing an icon for your application lets you showcase your app to users. In the desktop, an icon is the first introduction that users have to your app. The icon also appears on the application menu as a way for users to open your app.
+Designing an icon for your application lets you showcase your app to users. In the desktop, an image is the first introduction that users have to your app. The icon also appears on the application menu as a way for users to open your app.
 
-App icons are an essential vehicle for communicating your software. Simple, bold, and friendly, they describe the core idea and intent of a software.
+App icons are an essential vehicle for communicating your software. Simple, bold, and friendly; they describe the core idea and intent of a software.
 
 #### Design approach
 
-`Application` icon design is created by incorporating flat design and skeuomorphism. The basic design principle is that of consistency, and it’s based on Android’s community motto: *Be together not the same*. Icons use a baseline, and this will allow the icons to have different dimensions but still be consistent with each other.
+`Application` icon design is created by incorporating flat design and skeuomorphism. The basic design principle is that of consistency, and it’s based on Android’s community motto: *Be together not the same*. Icons use a baseline, and this will allow the images to have different dimensions but still be consistent with each other.
 
-Not everything is a square, a circle, a rectangle or in a particular shape. For instance Inkscape. Inkscape would’ve been replaced for something more generic instead the icon is based off the original logo and retains many of the features of the logo however it is consistent with the rest of the figures. In other cases like VLC change comes by re-imagining the application’s interface and keeping a particular trait of their branding: the orange color.
+Not everything is a square, a circle, a rectangle or in a particular shape — for instance Inkscape. Inkscape would’ve been replaced for something more generic instead the icon is based off the original logo and retains many of the features of the logo; however it is consistent with the rest of the figures. In other cases like VLC change comes by re-imagining the application’s interface and keeping a particular trait of their branding: the orange color.
 
-These icons use a _baseline_, and this allows them to have different dimensions but still be consistent with each other as their perspectives start from the same point. Icons are symmetric and pixel perfect and use borders to distinguish each element from the one below or above it and from the background of the application itself.
+These icons use a _baseline_, and this allows them to have different dimensions but still be consistent with each other as their perspectives start from the same point. Images are symmetric and pixel perfect and use borders to distinguish each element from the one below or above it and from the background of the application itself.
 
 The _baseline_ is created from the bottom guide set by the graphics area; in 64x64 icons that is 5px from the bottom of the canvas to the top; in 48x48 icons that is 4px and in 32x32 icons that is 2px.
 
-The icons are representative of the real world and metaphorical conceptions of the software. Including elements that are linked to the software functionality like UI elements in the icons can make the images recognizable to the users. There are instances, however, where it's best to adapt the original logo of the software to the style of the rest of the icons.
+The icons are representative of the real world and metaphorical conceptions of the software. Including elements that are linked to the software functionality like UI elements in the figures can make the images recognizable to the users. There are instances, however, where it's best to adapt the original logo of the software to the style of the rest of the icons.
 
 #### Size
 
@@ -79,7 +79,7 @@ The icons are representative of the real world and metaphorical conceptions of t
 
 #### Graphic area
 
-The graphic area for `application` icons will vary from size to size and form icon to icon. Unlike `action` icons `application` icons don't have to fit inside the defined area, but this area is to serve as boundaries to create the graphic.
+The graphics area for `application` icons will vary from size to size and form icon to icon. Unlike `action` icons `application` icons don't have to fit inside the defined area, but this area is to serve as boundaries to create the graphic.
 
 * 64x64: Create a new document; set the document size to 64x64, use the rectangle tool to draw a 54x54 square and center it; convert the object to guides by pressing `Shift+G`.
 * 48x48: Create a new document; set the document size to 48x48, use the rectangle tool to draw a 40x40 square and center it; convert the object to guides by pressing `Shift+G`.
@@ -147,11 +147,11 @@ See [Applications](https://github.com/NitruxSA/luv-icon-theme/wiki/Design-Docume
 
 #### Size
 
-The icons are displayed at 32x32, 24x24, 22x22 and 16x16. When creating icons for all these different sizes *avoid downscaling the original graphic* that is not the correct way to create a new icon for each size, instead, make a new icon from the ground up and accommodate the features of the larger icon into the smaller icon. Minimize the number of details in the icon as the size gets smaller.
+The icons are displayed at 32x32, 24x24, 22x22 and 16x16. When creating images for all these different sizes *avoid downscaling the original graphics* that is not the correct way to create a new icon for each size, instead, make a new icon from the ground up and accommodate the features of the larger image into the smaller figure. Minimize the number of details in the symbol as the size gets smaller.
 
 #### Graphic area
 
-The graphic area for `application` icons will vary from size to size and form icon to icon. Unlike `action` icons `application` icons don't have to fit inside the defined area, but this area is to serve as boundaries to create the graphic.
+The graphics area for `application` icons will vary from size to size and form icon to icon. Unlike `action` icons `application` icons don't have to fit inside the defined area, but this area is to serve as boundaries to create the graphic.
 
 * 32x32: Create a new document; set the document size to 32x32, use the rectangle tool to draw a 28x28 square and center it; convert the object to guides by pressing `Shift+G`.
 * 24x24: Create a new document; set the document size to 24x24, use the rectangle tool to draw a 20x20 square and center it; convert the object to guides by pressing `Shift+G`.
@@ -215,7 +215,7 @@ It's important that even though the design of the icon features an irregular sha
 
 ### Devices
 
-These icons are occasionally used by desktop environments in notifications or in some applications like Gnome Disks, Partition Manager, the Unity launcher, Plasma 5 System Settings, various file managers side panels and are used to display devices like hard drives, optical drives, CPU, RAM, input peripherals, etc.
+These icons are occasionally used by desktop environments in notifications or some applications like Gnome Disks, Partition Manager, the Unity launcher, Plasma 5 System Settings, various file managers side panels and are used to display devices like hard drives, optical drives, CPU, RAM, input peripherals, etc.
 
 #### Design approach
 
@@ -225,7 +225,7 @@ For 16x16 see [Actions](https://github.com/NitruxSA/luv-icon-theme/wiki/Design-D
 
 #### Size
 
-The icons are displayed at 48x48, 32x32 and 16x16. When creating icons for all these different sizes *avoid downscaling the original graphic* that is not the correct way to create a new icon for each size, instead, make a new icon from the ground up and accommodate the features of the larger icon into the smaller icon. Minimize the number of details in the icon as the size gets smaller.
+The icons are displayed at 48x48, 32x32 and 16x16. When creating images for all these different sizes *avoid downscaling the original graphics* that is not the correct way to create a new icon for each size, instead, make a new icon from the ground up and accommodate the features of the larger figure into the smaller icon. Minimize the number of details in the image as the size gets smaller.
 
 #### Graphic area
 
@@ -261,7 +261,7 @@ It's important that even though the design of the icon features an irregular sha
 
 ### Color Palettes
 
-Lüv uses the [Material Design Color Palette from Google](https://www.google.com/design/spec/style/color.html#color-color-palette). The icons are created using Inkscape, but Inkscape doesn't come with the appropriate color palette however you can download it from [this repository](https://github.com/drac/Material-Design-Color-Palette-for-Inkscape).
+Lüv uses the [Material Design Color Palette from Google](https://www.google.com/design/spec/style/color.html#color-color-palette). The icons are created using Inkscape, but Inkscape doesn't come with the appropriate color palette; however you can download it from [this repository](https://github.com/drac/Material-Design-Color-Palette-for-Inkscape).
 
 *The following is a recollection of tools and concepts to help non-designers create icons that are consistent with the style rules of this icon theme. It's important to understand these concepts.*
 
@@ -300,7 +300,7 @@ Written by Bethany Cartwright | @bhopecart](http://cdn2.hubspot.net/hub/53/hubfs
 
 ![](http://www.colorsontheweb.com/images/analogous.gif)
 
-*The complementary colors* are the colors which are directly opposite from one another on the color wheel. Complementary colors are contrasting and stand out against each other. 
+*The complementary colors* are the colors which are directly opposite from one another on the color wheel, these additional colors are contrasting and stand out against each other. 
 
 ![](http://www.colorsontheweb.com/images/complementary.gif)
 
@@ -335,7 +335,7 @@ Written by Bethany Cartwright | @bhopecart](http://cdn2.hubspot.net/hub/53/hubfs
 
 ### Pixel Perfect
 
-Pixel Perfect means that graphics are not blurry. It means that every element and object is aligned to the pixel grid in Inkscape. It means sharp and clear icons for the user desktop. Icons are all about clarity and communication. Blurry icons can’t communicate as good as sharp ones. Simple as that
+Pixel Perfect means that graphics are not blurry. It means that every element and object is aligned to the pixel grid in Inkscape. It means sharp and clear icons for the user desktop. Symbols are all about clarity and communication. Blurry images can’t communicate as good as sharp ones. Simple as that
 
 ##### Dimensions
 
@@ -343,7 +343,7 @@ Width and height should be even numbers. It could be of any standard size: 16×1
 
 ##### Units
 
-Pixels. That’s why it’s called pixel perfect, not millimeters perfect
+Pixels. That’s why it’s called pixel perfect, not millimeters perfect.
 
 ##### Align New Objects to Pixel Grid
 Ok, this one is significant. Go and check this feature. Press `Ctrl+Shift+D` and go to Snap and check *Snap to grids* is set to *Always snap*.
