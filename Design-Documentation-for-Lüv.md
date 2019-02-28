@@ -11,7 +11,7 @@ Be mindful of how icons are used in specific components in an interface, like th
 
 Each icon is created using our design guidelines to depict in minimal and straightforward forms the universal concepts used commonly throughout a UI.
 
-====
+________
 
 ### Actions
 
