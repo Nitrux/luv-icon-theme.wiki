@@ -84,7 +84,6 @@ The license as explained above allows you to do *whatever you want* as long as y
 
 # Notes
 
-* Lüv is only available in SVG form, and there are no plans to export it to raster images like PNGs.
 * Lüv is a production-ready icon theme, and there's no need for compiling or building at all.
-* Lüv is _**free and gratis artwork**_ but living costs are not. If you are able, please, consider sponsoring its development. You can do so by going here: http://nxos.org/sponsor/ and selecting an amount you're comfortable with.
+* Lüv is _**free and gratis artwork**_ but living costs are not. If you are able, please, consider sponsoring its development.
 * If you're looking for Flattr, it's available to download from [here](https://github.com/Nitrux/luv-icon-theme/releases).
