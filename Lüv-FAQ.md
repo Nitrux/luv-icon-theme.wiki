@@ -10,9 +10,7 @@ It features colors from Google’s Material Design color palette, but **they're 
 
 # Releases
 
-The latest release is version 0.4 - that is the latest *release*, but the repository is updated regularly with the occasional time off on weekends.
-
-Releases are tagged when there are enough portions of the theme done. It's recommended that **you clone the repository** rather than downloading the labeled released file if you want to enjoy the icon theme fully.
+It's recommended that **you clone the repository** rather than downloading the labeled released file if you want to enjoy the icon theme fully.
 
 # Installing and Updates
 
@@ -28,23 +26,23 @@ Lüv works on every desktop that follows the freedesktop standards.
 * if an icon is the default application icon, it's missing. *Report it*.
 * If an icon is from the environment default icons like Adwaita, Breeze, or Oxygen, it's missing. *Report it*.
 
-If you find any of those cases, read the [README](https://github.com/Nitrux/luv-icon-theme/blob/master/README.md) to report a missing icon properly.
+If you find any of those cases, read the [README](https://github.com/Nitrux/luv-icon-theme/blob/master/README.md) to report a missing icon accurately.
 
 * if the icon is in the theme and it's still not showing up, please contact the developer of that software and kindly suggest to not use absolute paths in their launchers. You may use [Hardcoded Icon Fixer](https://github.com/Foggalong/hardcode-fixer) to resolve this problem in the meantime.
 
-It's very important that issues have all of the information listed in the [README](https://github.com/Nitrux/luv-icon-theme/blob/master/README.md). *If your issue doesn't have all the information required* **, it won't be fixed**.
+Issues must have all of the information listed in the [README](https://github.com/Nitrux/luv-icon-theme/blob/master/README.md). *If your problem doesn't have all the info required* **, it won't be fixed**.
 
 # Completeness
 
-Lüv will eventually contain icons for all desktop environments. That basically means three things:
+Lüv will eventually contain icons for all desktop environments. That means three things:
 
 * No.1: Lüv will not have a bazillion icons. Many of those icons are no longer needed by the recent versions of said desktop environments.
 * No.2: Lüv won't ship with six versions (sizes) of some icons, why? Because doing that makes developers not use icons properly, using an icon from the `/actions` folder as an application icon or vice versa because "it works" is bad practice. Icons should be selected depending on where they will be used in the interface and not at random.
-* No.3: The icons that are added to the theme are exactly those that are required. No more, no less.
+* No.3: The icons that are added to the theme are precisely those that are required. No more, no less.
 
 # Using it in GTK 3 Systems
 
-Gnome Shell, Cinnamon, Budgie, and Pantheon use symbolic icons. Lüv ships with symbolic icons, but they're not used by default. You can enable them by opening the file`index.theme.` inside Lüv and Lüv Dark, scrolling to the bottom, and following the instructions there.
+Gnome Shell, Cinnamon, Budgie, and Pantheon use symbolic icons. Lüv ships with symbolic icons, but they're not used by default. You can enable them by opening the file`index.theme.` inside Lüv and Lüv Dark, scrolling to the bottom and following the instructions there.
 
 # Using it in GTK 2 Systems
 
