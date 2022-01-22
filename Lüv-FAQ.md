@@ -42,7 +42,7 @@ Lüv will eventually contain icons for all desktop environments. That means thre
 
 # Using it in GTK 3 Systems
 
-Gnome Shell, Cinnamon, Budgie, and Pantheon use symbolic icons. Lüv ships with symbolic icons, but they're not used by default. You can enable them by opening the file`index.theme.` inside Lüv and Lüv Dark, scrolling to the bottom and following the instructions there.
+Gnome Shell, Cinnamon, Budgie, and Pantheon use symbolic icons. Lüv ships with symbolic icons, but they're not used by default. You can enable them by opening the file`index.theme` inside Lüv and Lüv Dark, scrolling to the bottom and following the instructions there.
 
 # Using it in GTK 2 Systems
 
