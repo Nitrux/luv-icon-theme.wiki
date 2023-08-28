@@ -91,7 +91,7 @@ The graphics area for application icons will vary from size to size and icon to 
 
 > The visual discrepancy that results in having both elements with the same radius is notable and causes the icon to lose consistency with the styling.
 
-Height and width in rectangular icons can vary, but the height doesn't have to exceed the * visible area*. That means that, for example, icons can't exceed 54px in height but can have between 54 and 64px in width in 64x64 icons. 
+Height and width in rectangular icons can vary, but the height doesn't have to exceed the *visible area*. That means that, for example, icons can't exceed 54px in height but can have between 54 and 64px in width in 64x64 icons. 
 
 The diameter of circular icons is **fixed**:
 
@@ -341,7 +341,7 @@ Pixel Perfect means that graphics are not blurry. It means that every element an
 
 #### Dimensions
 
-Width and height should be even numbers. It could be of any standard size: 16×16, 22×22; 32×32, 48×48; 64×64 128×128, etc.
+Width and height should be even numbers. It could be of any standard size: 16x16, 22x22; 32x32, 48x48; 64x64 128x128, etc.
 
 #### Units
 
