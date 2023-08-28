@@ -360,15 +360,4 @@ Okay, this one is significant. Press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>D</kb
 
 1. [PIXEL PERFECT PRECISION HANDBOOK 3](https://ustwo.com/blog/the-ustwo-pixel-perfect-precision-handbook-3/)
 
-2. [How to Master Pixel Perfect Icons](http://iconutopia.com/how-to-design-pixel-perfect-icons/)## Overview
-
-Lüv features two styles of icons:
-
-* Monochrome images for actions, buttons, sidebars, panels, and contextual menus; and
-* Colorful icons for folders, applications, categories, and mime types. 
-
-Monochrome icons are user-friendly and straightforward; these icons are highly simplified in nature for use in small sizes. At the same time, colorful images are more literal. Still, they can also be metaphorical; these icons have more complex designs that instantly allow users to recognize the concept that the graphic represents.
-
-Be mindful of how icons are used in specific components in an interface, like the application toolbar, buttons, or dialog windows, where images will inevitably vary in size and design.
-
-Each icon is created using our design guidelines to depict the common universal concepts throughout a UI in minimal and straightforward forms.
+2. [How to Master Pixel Perfect Icons](http://iconutopia.com/how-to-design-pixel-perfect-icons/)
