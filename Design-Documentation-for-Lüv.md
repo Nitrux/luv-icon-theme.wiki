@@ -89,7 +89,7 @@ The graphics area for application icons will vary from size to size and icon to 
 
 **Application** icons use squares and rectangles with a radius of 3px, 2px, 1px, and 0px or circles. Applying the correct radius depends on the icon's size and how many elements are already layered in the canvas. For instance, In a 64x64 icon, the *root element* will have corners with a radius of 3px, and the element above it will have a radius of 2px. For 48x48 and 32x32 icons, the *root element* has a radius of 2px, and the element above will have a radius of 1px.
 
-> The visual discrepancy resulting in elements with the same radius is notable and causes the icon to lose consistency with the styling.
+> The visual discrepancy that results in having both elements with the same radius is notable and causes the icon to lose consistency with the styling.
 
 Height and width in rectangular icons can vary, but the height doesn't have to exceed the *visible area*. That means that, for example, icons can't exceed 54px in height but can have between 54 and 64px in width in 64x64 icons. 
 
@@ -101,11 +101,11 @@ The diameter of circular icons is **fixed**:
 
 #### Borders
 
-**Application** icons use 1px borders to differentiate elements from each other and the application background. At all times, the border must be 1px. The border is created by drawing a more significant or prominent element and then a minor element above it, not by using the border that Inkscape adds to the elements. The border color is darker than the element above it, using the [HSL color model](https://en.wikipedia.org/wiki/HSL_and_HSV); the border has a lower _lightning_ value of -10 than the element above, which is lighter.
+**Application** icons use 1px borders to differentiate elements from each other and the application background. At all times, the border must be 1px. The border is created by drawing a more significant or prominent element and then a smaller element above it, not by using the border that Inkscape adds to the elements. The border color is darker than the element above it, using the [HSL color model](https://en.wikipedia.org/wiki/HSL_and_HSV); the border has a lower _lightning_ value of -10 than the element above, which is lighter.
 
 #### Shadows
 
-**Application** icons use **drop shadows** to accentuate their shape from the application's background or the application launcher. The most prominent shadow is the shadow of the *root element*. The shadow of this element is divided into three objects, but the size, the radius of its corners, and the starting point of the gradient vary in size to an extent. The shadow of the *root element* is also determined by the shape of the icon, whether it is a regular shape like a square, rectangle, or a circle or an irregular shape like a rhombus.
+**Application** icons use **drop shadows** to accentuate their shape from the application's background or the application launcher. The most prominent shadow is the shadow of the *root element*. The shadow of this element is divided into three objects, but the size, the radius of its corners, and the starting point of the gradient are different in size to an extent. The shadow of the *root element* is also determined by the shape of the icon, whether it is a regular shape like a square, rectangle, or a circle or an irregular shape like a rhombus.
 
 *For regular shapes*:
 
@@ -145,11 +145,11 @@ These icons are used in start menus like Kickoff, Cinnamon, XFCE, LXDE, and Mate
 
 #### Design approach
 
-See [Applications](https://github.com/NitruxSA/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv#design-approach).
+See [Applications](https://github.com/Nitrux/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv#design-approach).
 
 #### Size
 
-The icons are displayed at 32x32, 24x24, 22x22 and 16x16. When creating images for all these different sizes *avoid downscaling the original graphics* that is not the correct way to create a new icon for each size; instead, make a new icon from the ground up and accommodate the features of the larger image into the more petite figure. Please just minimize the number of details in the symbol as the size gets smaller.
+The icons are displayed at 32x32, 24x24, 22x22 and 16x16. When creating images for all these different sizes *avoid downscaling the original graphics* that is not the correct way to create a new icon for each size; instead, make a new icon from the ground up and accommodate the features of the larger image into the more petite figure. Please just make sure to minimize the number of details in the symbol as the size gets smaller.
 
 #### Graphic area
 
@@ -162,7 +162,7 @@ The graphics area for application icons will vary from size to size and icon to 
 
 #### Geometry
 
-See [Applications](https://github.com/NitruxSA/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv#geometry-1). For 32x32 icons, the *root element* has a radius of 2px and the element above will have a radius of 1px. For 24x24, 22x22, and 16x16 icons, the *root element* has a radius of 1px, and the element above will have a radius of 0px.
+See [Applications](https://github.com/Nitrux/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv#geometry-1). For 32x32 icons, the *root element* has a radius of 2px and the element above will have a radius of 1px. For 24x24, 22x22, and 16x16 icons, the *root element* has a radius of 1px, and the element above will have a radius of 0px.
 
 The diameter of circular icons is **fixed**:
 
@@ -173,11 +173,11 @@ The diameter of circular icons is **fixed**:
 
 #### Borders
 
-See [Applications](https://github.com/NitruxSA/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv#borders).
+See [Applications](https://github.com/Nitrux/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv#borders).
 
 #### Shadows
 
-See [Applications](https://github.com/NitruxSA/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv#shadows).
+See [Applications](https://github.com/Nitrux/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv#shadows).
 
 *For regular shapes*:
 
@@ -195,7 +195,7 @@ See [Applications](https://github.com/NitruxSA/luv-icon-theme/wiki/Design-Docume
 
 * Circles:
 
-  * See [Applications](https://github.com/NitruxSA/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv#shadows).
+  * See [Applications](https://github.com/Nitrux/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv#shadows).
 
     * *32x32*: Move the three elements to the bottom edge of the canvas.
     * *24x24*: Move the three elements to the bottom edge of the canvas.
@@ -221,9 +221,9 @@ Desktop environments occasionally use these icons in notifications or applicatio
 
 #### Design approach
 
-For 48x48 and 32x32 see [Applications](https://github.com/NitruxSA/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv#design-approach).
+For 48x48 and 32x32 see [Applications](https://github.com/Nitrux/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv#design-approach).
 
-For 16x16 see [Actions](https://github.com/NitruxSA/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv#actions).
+For 16x16 see [Actions](https://github.com/Nitrux/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv#actions).
 
 #### Size
 
@@ -231,23 +231,23 @@ The icons are displayed at 48x48, 32x32, and 16x16. When creating images for all
 
 #### Graphic area
 
-For 48x48 and 32x32 see [Applications](https://github.com/NitruxSA/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv#graphic-area).
+For 48x48 and 32x32 see [Applications](https://github.com/Nitrux/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv#graphic-area).
 
-For 16x16 see [Actions](https://github.com/NitruxSA/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv#actions).
+For 16x16 see [Actions](https://github.com/Nitrux/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv#actions).
 
 #### Geometry
 
-For 48x48 and 32x32 see [Applications](https://github.com/NitruxSA/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv#geometry-1).
+For 48x48 and 32x32 see [Applications](https://github.com/Nitrux/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv#geometry-1).
 
-For 16x16 see [Actions](https://github.com/NitruxSA/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv#actions).
+For 16x16 see [Actions](https://github.com/Nitrux/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv#actions).
 
 #### Borders
 
-For 48x48 and 32x32 see [Applications](https://github.com/NitruxSA/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv#borders).
+For 48x48 and 32x32 see [Applications](https://github.com/Nitrux/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv#borders).
 
 #### Shadows
 
-For 48x48 and 32x32 see [Applications](https://github.com/NitruxSA/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv#shadows).
+For 48x48 and 32x32 see [Applications](https://github.com/Nitrux/luv-icon-theme/wiki/Design-Documentation-for-L%C3%BCv#shadows).
 
 It's vital that even though the design of the icon features an irregular shape, the shadow must be consistent.
 
