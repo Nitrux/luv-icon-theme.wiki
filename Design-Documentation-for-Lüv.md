@@ -9,7 +9,7 @@ Monochrome icons are user-friendly and straightforward; these icons are highly s
 
 Be mindful of how icons are used in specific components in an interface, like the application toolbar, buttons, or dialog windows, where images will inevitably vary in size and design.
 
-Each icon is created using our design guidelines to depict the universal concepts used commonly throughout a UI in minimal and straightforward forms.
+Each icon is created using our design guidelines to depict the common universal concepts throughout a UI in minimal and straightforward forms.
 
 ________
 
@@ -31,13 +31,13 @@ Inkscape provides a preview mode where you can visualize the icon in 16px, 24px,
 
 #### Icon grid
 
-The icon grid has been developed to facilitate consistency and establish a clear set of rules for positioning graphic elements. To visualize the icon grid for action icons, press <kbd>Shift</kbd>+<kbd>spacebar</kbd>.
+The icon grid has been developed to facilitate consistency and establish clear rules for positioning graphic elements. To visualize the icon grid for action icons, press <kbd>Shift</kbd>+<kbd>spacebar</kbd>.
 
 #### Graphic area
 
-Overall, the graphics elements should fit within a 16x16 area in 22x22 and 24x24 icons and a 12x12 area in 16x16 icons; however, in cases where the graphic is wider, it can use up to 22px or 24px for 22x22 and 24px icons or 12px, for 16x16px icons. Graphic elements need to keep the proper aspect ratio of their representation. Icons must always have the same height of 16px for 22x22 and 24x24 icons and 12px for 16x16 icons.
+Overall, the graphics elements should fit within a 16x16 area in 22x22 and 24x24 icons and a 12x12 area in 16x16 icons; however, in cases where the graphic is more expansive, it can use up to 22px or 24px for 22x22 and 24px icons or 12px, for 16x16px icons. Graphic elements need to keep the proper aspect ratio of their representation. Icons must always have the same height of 16px for 22x22 and 24x24 icons and 12px for 16x16 icons.
 
-> When adding symbols to graphics such as "+," "-," etc., they should be placed at the bottom right corner of the bigger graphics, and there must be at least 2px of clearance between each element for 22x22 and 24x24 icons and 1px for 16x16 icons. The symbols should be 6x6 for 22x22 and 24x24 images and 5x5 for 16x16 icons.
+> When adding symbols to graphics such as "+," "-," etc., they should be placed at the bottom right corner of the larger graphics, and there must be at least 2px of clearance between each element for 22x22 and 24x24 icons and 1px for 16x16 icons. The symbols should be 6x6 for 22x22 and 24x24 images and 5x5 for 16x16 icons.
 
 #### Geometry
 
@@ -51,7 +51,7 @@ ________
 
 ### Symbolic action icons for GTK 3
 
-Symbolic icons are the same as 16x16 icons and, therefore, follow the same rules for their design. These icons, however, use a specific color: `#bebebe`, which allows these icons to change color depending on the GTK theme used. If this color is not used, then *icons will not change their color*.
+Symbolic icons are the same as 16x16 icons and, therefore, follow the same rules for their design. These icons, however, use a specific color: #bebebe, which allows these icons to change color depending on the GTK theme used. If this color is not used, then *icons will not change their color*.
 
 ________
 
@@ -141,7 +141,7 @@ It's vital that even though the design of the icon features an irregular shape, 
 
 ### Categories
 
-These icons are used in start menus like Kickoff, Cinnamon, XFCE, LXDE, and Mate for the categories where installed software are sorted like Education, Graphics, Multimedia, Utilities, etc.
+These icons are used in start menus like Kickoff, Cinnamon, XFCE, LXDE, and Mate for the categories where installed software is sorted like Education, Graphics, Multimedia, Utilities, etc.
 
 #### Design approach
 
@@ -149,11 +149,11 @@ See [Applications](https://github.com/NitruxSA/luv-icon-theme/wiki/Design-Docume
 
 #### Size
 
-The icons are displayed at 32x32, 24x24, 22x22 and 16x16. When creating images for all these different sizes *avoid downscaling the original graphics* that is not the correct way to create a new icon for each size; instead, make a new icon from the ground up and accommodate the features of the larger image into the smaller figure. Please just make sure to minimize the number of details in the symbol as the size gets smaller.
+The icons are displayed at 32x32, 24x24, 22x22 and 16x16. When creating images for all these different sizes *avoid downscaling the original graphics* that is not the correct way to create a new icon for each size; instead, make a new icon from the ground up and accommodate the features of the larger image into the more petite figure. Please just make sure to minimize the number of details in the symbol as the size gets smaller.
 
 #### Graphic area
 
-The graphics area for application icons will vary from size to size and icon to icon. Unlike action icons, application icons don't have to fit inside the defined area, but this area is to serve as a boundary to create the graphic.
+The graphics area for application icons will vary from size to size and icon to icon. Unlike action icons, application icons don't have to fit inside the defined area, but this area serves as a boundary to create the graphic.
 
 * 32x32: Create a new document; set the document size to 32x32, use the rectangle tool to draw a 28x28 square and center it; convert the object to guides by pressing <kbd>Shift</kbd>+<kbd>G</kbd>
 * 24x24: Create a new document; set the document size to 24x24, use the rectangle tool to draw a 20x20 square and center it; convert the object to guides by pressing <kbd>Shift</kbd>+<kbd>G</kbd>
@@ -227,7 +227,7 @@ For 16x16 see [Actions](https://github.com/NitruxSA/luv-icon-theme/wiki/Design-D
 
 #### Size
 
-The icons are displayed at 48x48, 32x32, and 16x16. When creating images for all these different sizes *avoid downscaling the original graphics* that is not the correct way to create a new icon for each size; instead, make a new icon from the ground up and accommodate the features of the larger figure into the smaller icon. Please just minimize the number of details in the image as the size gets smaller.
+The icons are displayed at 48x48, 32x32, and 16x16. When creating images for all these different sizes *avoid downscaling the original graphics* that is not the correct way to create a new icon for each size; instead, make a new icon from the ground up and accommodate the features of the more prominent figure into the smaller icon. Please just minimize the number of details in the image as the size gets smaller.
 
 #### Graphic area
 
@@ -282,7 +282,7 @@ Written by Bethany Cartwright | @bhopecart](http://cdn2.hubspot.net/hubfs/53/123
 
 *Hue*: Hue is synonymous with what we mean by "color." For instance, All primary and secondary colors are "hues."
 
-*Shade*: You may recognize the term "shade" because it's often used to refer to light and dark versions of the same hue. But a shade is technically the color you get when you add black to any given hue. The various "shades" refer to how much black you're adding.
+*Shade*: You may recognize the term "shade" because it's often used to refer to light and dark versions of the same hue. But a shade is technically the color adding black to any hue. The various "shades" refer to how much black you're adding.
 
 *Tint*: A tint is the opposite of shade, but people don't often distinguish between a color's tone and a color's hue. You get a different tint when you add white to the color. So, color can have a range of both shades and tints.
 
@@ -302,7 +302,7 @@ Written by Bethany Cartwright | @bhopecart](http://cdn2.hubspot.net/hub/53/hubfs
 
 ![](http://www.colorsontheweb.com/images/analogous.gif)
 
-*The complementary colors* are the colors directly opposite from one another on the color wheel; these additional colors contrast and stand out against each other. 
+*The complementary colors* are the colors directly opposite on the color wheel; these additional colors contrast and stand out against each other. 
 
 ![](http://www.colorsontheweb.com/images/complementary.gif)
 
@@ -310,7 +310,7 @@ Written by Bethany Cartwright | @bhopecart](http://cdn2.hubspot.net/hub/53/hubfs
 
 ![](http://www.colorsontheweb.com/images/split.gif)
 
-*Triad colors* are three hues equidistant on the color wheel.
+*Tertiary colors* are three hues equidistant on the color wheel.
 
 ![](http://www.colorsontheweb.com/images/triad.gif)
 
@@ -341,7 +341,7 @@ Pixel Perfect means that graphics are not blurry. It means that every element an
 
 #### Dimensions
 
-Width and height should be even numbers. It could be of any standard size: 16x16, 22x22; 32x32, 48x48; 64x64 128x128, etc.
+Width and height should be even numbers. It could be of any standard size: 16x16, 22x22, 32x32, 48x48, 64x64, 128x128, etc.
 
 #### Units
 
@@ -353,7 +353,7 @@ Okay, this one is significant. Press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>D</kb
 
 *Using whole object measurements* is the key to creating pixel-perfect icons. Ensure all the dimensions, object sizes, positioning coordinates, stroke width, etc., are whole numbers—every measurement. Avoid any free-hand drawing for regular shapes. Instead, choose an object tool (ellipse, rectangle, etc.) and click on the screen.
 
-*All numbers should be even*. When working on your icons, keep your object height and width measurements in even numbers (2, 4, 6, 8, 10, 12, etc..).
+*All numbers should be even*. When working on your icons, keep your object height and width measurements in even numbers (2, 4, 6, 8, 10, 12, etc.)
 
 
 #### References
@@ -371,4 +371,4 @@ Monochrome icons are user-friendly and straightforward; these icons are highly s
 
 Be mindful of how icons are used in specific components in an interface, like the application toolbar, buttons, or dialog windows, where images will inevitably vary in size and design.
 
-Each icon is created using our design guidelines to depict the universal concepts used commonly throughout a UI in minimal and straightforward forms.
+Each icon is created using our design guidelines to depict the common universal concepts throughout a UI in minimal and straightforward forms.
