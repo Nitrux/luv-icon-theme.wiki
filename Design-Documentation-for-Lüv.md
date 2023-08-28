@@ -81,9 +81,9 @@ The icons represent the real and metaphorical conceptions of the software. Inclu
 
 The graphics area for application icons will vary from size to size and icon to icon. Unlike action icons, application icons don't have to fit inside the defined area, but this area serves as a boundary to create the graphic.
 
-* 64x64: Create a new document; set the document size to 64x64, use the rectangle tool to draw a 54x54 square and center it; convert the object to guides by pressing `Shift+G.`
-* 48x48: Create a new document; set the document size to 48x48, use the rectangle tool to draw a 40x40 square and center it; convert the object to guides by pressing `Shift+G.`
-* 32x32: Create a new document; set the document size to 32x32, use the rectangle tool to draw a 28x28 square and center it; convert the object to guides by pressing `Shift+G.`
+* 64x64: Create a new document; set the document size to 64x64, use the rectangle tool to draw a 54x54 square and center it; convert the object to guides by pressing <kbd>Shift</kbd>+<kbd>G</kbd>
+* 48x48: Create a new document; set the document size to 48x48, use the rectangle tool to draw a 40x40 square and center it; convert the object to guides by pressing <kbd>Shift</kbd>+<kbd>G</kbd>
+* 32x32: Create a new document; set the document size to 32x32, use the rectangle tool to draw a 28x28 square and center it; convert the object to guides by pressing <kbd>Shift</kbd>+<kbd>G</kbd>
 
 #### Geometry
 
