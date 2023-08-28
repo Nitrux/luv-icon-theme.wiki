@@ -51,7 +51,7 @@ ________
 
 ### Symbolic action icons for GTK 3
 
-Symbolic icons are the same as 16x16 icons and, therefore, follow the same rules for their design. These icons, however, use a specific color: `#bebebe,` which allows these icons to change color depending on the GTK theme used. If this color is not used, then * icons will not change their color*.
+Symbolic icons are the same as 16x16 icons and, therefore, follow the same rules for their design. These icons, however, use a specific color: #bebebe, which allows these icons to change color depending on the GTK theme used. If this color is not used, then * icons will not change their color*.
 
 ________
 
